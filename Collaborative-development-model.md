@@ -15,9 +15,9 @@ The following lists our best practice recommendations for pull requests. If you 
 
 * Avoid having merge commits in your pull request. There is rarely if ever a benefit to having them; if you must merge into your feature branch, whether from upstream or from a branch of your own, use `git rebase` instead of `merge`.
 
-    > GitHub allows rebased branches to be pushed to already open pull requests, so rebasing is still possibly for a branch even after having opened a pull request. (You will probably need to use `--force` when pushing.)
+    > GitHub allows rebased branches to be pushed to already open pull requests, so rebasing is still possible for a branch even after having opened a pull request. (You will probably need to use `--force` when pushing.)
 
-* Expect that the developer who merges the pull requests decides to do so by [squashing the commits] into one.
+* Expect that the developer who merges the pull request decides to do so by [squashing the commits] into one.
 
     > Note that this means that once merged into master, your change set can only easily be revoked (backed out) as a whole. For single-scoped pull requests, this makes a lot of sense, and in fact backing out change sets later that consist of many commits can be cumbersome. However, it is also another reason for why your pull request should be single-scoped. If for some reason you want to insist on a merge commit that keeps every individual commit in your pull request, please expressly state that in your pull request.
 
