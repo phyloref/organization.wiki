@@ -31,14 +31,14 @@ If the output file has changed, a developer can compare the file using pytest (w
     1. Lists of expected objects can be checked to ensure that they exist and are of the right type.
     2. A list of expected triples can be checked to ensure that they have been generated correctly.
     3. Requirements could be expressed in Python, such as statements like "every instance in the Node class should have a sibling or a parent node".
+      - Example: https://github.com/gaurav/phylo2owl/commit/e0ad699f952dcc6e43aa737c8390f0d147b0e2d7
     4. Two RDF/XML files can be compared at the level of triples, ensuring that they are identical (comparing them as text files will likely be easier).
 
 3. Validation of triples
   - We can use Shape Expressions (ShEx: http://shex.io/), SHACL (https://www.w3.org/TR/shacl/) or write tests in SPARQL (http://ceur-ws.org/Vol-952/paper_2.pdf).
  - Currently, I’ve managed to get ShEx working with a lot of hacking on https://github.com/hsolbrig/shexypy -- this is probably not something we want to use unless it’s a big improvement over something simpler, like SPARQL. 
-    - Example output: $$$
-  - If we write tests in SPARQL, we can use SPIN as a testing platform: http://www.slideshare.net/HolgerKnublauch/spin-in-five-slides
-    - Example output: $$$
+    - Example ShExML file: https://github.com/gaurav/phylo2owl/blob/fc32a7e8d81ac994afc5af35717dfd5d77a8d3fa/tests/shex/Node.shexml
+    - Hacky script to use shexypy library to test nodes against ShExML: https://github.com/gaurav/phylo2owl/blob/fc32a7e8d81ac994afc5af35717dfd5d77a8d3fa/tests/shex/shex.py
 
 4. Validation of reasoning
   - Any of the techniques listed above for testing RDF or triples can also be applied to the output from a reasoner.
@@ -48,4 +48,4 @@ Our primary goal will probably be to test whether a particular phyloreference ma
     2. An input phyloreference (as OWL), and
     3. A list of expected nodes that should be matched (as RDF)
 
-  - These could be coded as Python tests using rdflib, e.g. $$$
+  - These could be coded as Python tests using rdflib, as in the example above, but based on the reasoned triples.
