@@ -1,0 +1,1 @@
+[![Phyloref Logo](http://phyloref.org/images/logo/Phyloref-icon.png)](http://phloref.org) Funded by the US National Science Foundation through collaborative grants [DBI-1458484](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1458484) and [DBI-1458604](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1458604). See [Funding](http://www.phyloref.org/about/#funding) for details.
