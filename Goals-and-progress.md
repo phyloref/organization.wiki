@@ -1,1 +1,2 @@
-[Page for setting goals weekly and tracking project progress]
+# Page for setting goals and tracking project progress, updated weekly
+
