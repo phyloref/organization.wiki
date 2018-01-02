@@ -11,4 +11,4 @@
  * [ ] SPNHC-TDWG 2018: Open call for symposia and workshops
    * Proposals due 24 January 2018
  * [ ] Plan for reviewing [large pull request](https://github.com/phyloref/curation-workflow/pull/7) for the Curation Workflow.
- * [ ] Evolution 2018 abstract due Jan 15. Most suitable symposium: Comparing phylogenetic trees: why and how?
+ * [ ] Evolution 2018 abstract due Jan 15. Most suitable symposium: [Comparing phylogenetic trees: why and how?](http://evolutionmontpellier2018.org/symposia)
