@@ -8,3 +8,5 @@
    * Key issue: we don't want to duplicate functionality between the Curation Tool and RegNum where it comes to 
    * Can RegNum meet our need for extracting phyloreferences from the literature?
    * For example: the curation tool will produce JSON-LD content, which could potentially be ingested by RegNum. Should we modify RegNum to emit JSON-LD and turn the Curation Tool into a visualizer of JSON-LD rather than an editor?
+ * [ ] SPNHC-TDWG 2018: Open call for symposia and workshops
+   * Proposals due 24 January 2018
