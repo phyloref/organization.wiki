@@ -5,7 +5,7 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] Continue writing the critique of Concept Taxonomy, more specifically,
    - [ ] Read and review several papers (Kennedy et al., 2005; Berendsohn) and survey databases that had or attempted to implement some (Berendsohn's plant/bryophyte database, GBIF, Fishbase). 
    - [ ] Try to understand and write about why concept taxonomy sensu Berendsohn & Kennedy did not get adopted by major databases.
-   - [ ] Read Nico Franz's latest MS on bird phylogenomics. 
+   - [ ] Read Nico Franz's latest MS on reconciling two bird phylogenomic studies. 
  - [ ] Write down a list of questions that I have about the project.
 ## Gaurav's goals:
  - [ ] Get feedback on my three pull requests, with the goal of getting the blog post published this weekend or early next week.
