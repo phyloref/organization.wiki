@@ -7,7 +7,7 @@ Page for setting goals and tracking project progress, updated weekly
    - [ ] Try to understand and write about why concept taxonomy sensu Berendsohn & Kennedy did not get adopted by major databases.
    - [ ] Read Nico Franz's latest MS on reconciling two bird phylogenomic studies. 
  - [ ] Write down a list of questions that I have about the Phyloreferencing project.
- - [] Learn how to use Github to manage projects. Watch []
+ - [ ] Learn how to use Github to manage projects. Watch this (video)[https://resources.github.com/webcasts/GitHub-managing-your-projects/]
 ## Gaurav's goals:
  - [ ] Get feedback on my three pull requests, with the goal of getting the blog post published this weekend or early next week.
    - [ ] Blog post on matching specifiers: [phyloref/phyloref.github.io#28](https://github.com/phyloref/phyloref.github.io/pull/28)
