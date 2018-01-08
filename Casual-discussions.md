@@ -1,3 +1,10 @@
+# Jan 08, 2018 Gaurav and Guanyang
+GY: Currently experiencing some writer's block. Concept taxonomy. There have been at least three attempts to implement - Berendshon, Zhong, Kennedy and Franz.
+
+Gaurav: NF talked about the challenges of concept taxonomy. What would it take for people to use it. Killer application. Lotus123, first spreadsheet application. It is so useful that users will make investment to learn to use it. TDWG discussions often brought up this issue. For example, R. Page would also talk about why we need to integrate data and how it will facilitate science. GY: Is an killer application analogous to paradigm shift? GV: Not really.
+
+Added value of learning a tool/method needs to be obvious and substantial. For example, a pretty ggplot2 graph will easily convince a student to invest two months to learn it.
+
 # Jan 02, 2018 Gaurav and Guanyang
 Phyloreference is a machine-readable formulation of a phylogenetic clade definition. In its simplest form, it's just a set of specifiers (that define a phylogenetic clade). 
 
