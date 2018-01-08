@@ -6,7 +6,7 @@ Gaurav: NF talked about the challenges of concept taxonomy. What would it take f
 
 Added value of learning a tool/method needs to be obvious and substantial. For example, a pretty ggplot2 graph will easily convince a student to invest two months to learn it.
 
-GV: What's the big story [of concept taxonomy]? J. Cracraft: We do not care - if we aren't sure, we just go check the specimen. There is little doubt that biologists consent that names are ambiguous, but . Reconcilable ambiguity.
+GV: What's the big story [of concept taxonomy]? J. Cracraft: We do not care - if we aren't sure, we just go check the specimen. There is little doubt biologists agree that names are ambiguous, but the perception of ambiguity is not homogenous -- most would feel negative about, but some may argue ambiguity is essential and even beneficial. *Reconcilable ambiguity.*
 
 Can we model or document the history of taxonomic changes ever since Linnaeus. Sangster (2009, 2011) on taxonomic change, found that diagnosability is what taxonomists really cared about.
 
