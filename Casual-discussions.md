@@ -6,7 +6,9 @@ Gaurav: NF talked about the challenges of concept taxonomy. What would it take f
 
 Added value of learning a tool/method needs to be obvious and substantial. For example, a pretty ggplot2 graph will easily convince a student to invest two months to learn it.
 
-GV: What's the big story [of concept taxonomy]? J. Cracraft: We do not care - if we aren't sure, we just go check the specimen. 
+GV: What's the big story [of concept taxonomy]? J. Cracraft: We do not care - if we aren't sure, we just go check the specimen. There is little doubt that biologists consent that names are ambiguous, but . Reconcilable ambiguity.
+
+Can we model or document the history of taxonomic changes ever since Linnaeus. Sangster (2009, 2011) on taxonomic change, found that diagnosability is what taxonomists really cared about.
 
 # Jan 02, 2018 Gaurav and Guanyang
 Phyloreference is a machine-readable formulation of a phylogenetic clade definition. In its simplest form, it's just a set of specifiers (that define a phylogenetic clade). 
