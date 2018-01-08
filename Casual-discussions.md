@@ -4,9 +4,7 @@ GY: Currently experiencing some writer's block. Concept taxonomy. At least four 
 
 Research idea: Can we model or document the history of taxonomic changes ever since Linnaeus? Look up Sangster (2009, 2011) who wrote about taxonomic change and found that diagnosability is what taxonomists really cared about. 
 
-Thought experiment: If we were to pitch concept taxonomy to Carl Linnaeus, how would he think of it at his time?
-
-Minor question: What kinds of taxonomic changes existed at Linnaeus' time? Name change (e.g., generic transfer)?
+Thought experiment: If we were to pitch concept taxonomy to Carl Linnaeus, how would he think of it at his time? How about phyloreferencing (despite that Linnaeus didn't know about phylogenetics). A corollary question that came from the thought experiment was that what kinds of taxonomic changes existed at Linnaeus' time? Name change (e.g., generic transfer)?
 
 # Jan 02, 2018 Gaurav and Guanyang
 Phyloreference is a machine-readable formulation of a phylogenetic clade definition. In its simplest form, it's just a set of specifiers (that define a phylogenetic clade). 
