@@ -6,7 +6,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 * I started writing down my questions and thoughts about our project, but also more generally about taxonomy and biodiversity data integration. Link to the doc will be shared via email.
 
-* Started reading Franz et al's latest manuscript on reconciling two bird phylogenies, which feels more or less like another test case of running Euler/X. 
+* Read Introduction and some of the M&M of Franz et al's latest manuscript on reconciling two bird phylogenies, which feels more or less like another test case of running Euler/X. The authors claim at least two major conceptual advances: concept congruences at higher-level can be attained in spite of non-overlapping taxon sampling and diverging perspectives can be reconciled and verbalized.
 
 **Goals**
  - [ ] Concept Taxonomy critique
