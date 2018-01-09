@@ -14,6 +14,15 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] Learn how to write on own computer and push commits to Github. 
  - [ ] Continue developing the list of questions I have about our project.
 
+## Gaurav's goals
+ - [ ] Write the blog post on the Durham trip.
+ - [ ] Respond to Hilmar's feedback on [the curation workflow](https://github.com/phyloref/curation-workflow/pull/7#issuecomment-356185581) and [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28#issuecomment-356185571).
+ - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
+   - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
+ - [ ] Add support for identifying unmatched specifiers in the Curation Workflow: [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
+   - Started work on this in [curation-workflow/report_unmatched_tu](https://github.com/phyloref/curation-workflow/tree/report_unmatched_tu) and [jphyloref/report_unmatched_tu](https://github.com/phyloref/jphyloref/tree/report_unmatched_tu), but requires better error reporting from the add-labels.py script before this is done.
+ - [ ] Start developing Curation Tool, version 0.1.
+
 # Jan 02-05, 2018
 ## Guanyang's goals:
  - [ ] Continue writing the critique of Concept Taxonomy, more specifically,
@@ -24,9 +33,9 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] Learn how to use Github to manage projects. Watch this [video](https://resources.github.com/webcasts/GitHub-managing-your-projects/)
 
 ## Gaurav's goals:
- - [ ] Get feedback on my three pull requests, with the goal of getting the blog post published this weekend or early next week.
-   - [ ] Blog post on matching specifiers: [phyloref/phyloref.github.io#28](https://github.com/phyloref/phyloref.github.io/pull/28)
-   - [ ] Big pull request on the Curation Workflow: [phyloref/curation-workflow#7](https://github.com/phyloref/curation-workflow/pull/7)
+ - [x] Get feedback on my three pull requests, with the goal of getting the blog post published this weekend or early next week.
+   - [x] Blog post on matching specifiers: [phyloref/phyloref.github.io#28](https://github.com/phyloref/phyloref.github.io/pull/28)
+   - [x] Big pull request on the Curation Workflow: [phyloref/curation-workflow#7](https://github.com/phyloref/curation-workflow/pull/7)
    - [x] Updated the Java reasoner in line with the above two changes: [phyloref/jphyloref#1](https://github.com/phyloref/jphyloref/pull/1)
  - [x] Develop an initial design for the Curation Tool that can be reviewed by the other team members.
  - [ ] Start developing Curation Tool, version 0.1.
