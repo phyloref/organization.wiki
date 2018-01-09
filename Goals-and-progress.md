@@ -1,9 +1,8 @@
 Page for setting goals and tracking project progress, updated weekly
 # Jan 08-12, 2018
-## Guanyang's updates 
-## Guanyang's goals of the week
+## Guanyang's updates and this week's goals
  - [ ] Concept Taxonomy critique
-   - [ ] Develop a more thorough analysis on two particular issues: (1) why Berendsohn and Kennedy's concept taxonomy models did not get widely used in specimen databases? The history appears to be not well documented. I might have to approach Berendsohn himself for a direct conversation. Not a huge priority, though (meaning that the critique can still be developed even I fail to present a full historical analysis of Berendsohn's concept taxonomy). (2) For each of the perceived challenges facing concept taxonomy that I have outlined, I would like to expand the writing. I will need illustrate the challenges using examples, hypothetical or actual. 
+   - [ ] Develop a more thorough analysis on two particular issues: (1) why Berendsohn and Kennedy's concept taxonomy models did not get widely used in specimen databases? The history appears to be not well documented. I might have to approach Berendsohn himself for a direct conversation. Not a huge priority, though (meaning that the critique can still be developed even I fail to present a full historical analysis of Berendsohn's concept taxonomy). (2) For each of the perceived challenges facing concept taxonomy that I have outlined, I would like to expand the writing to something more substantial. More specifically, I will need to I will need to illustrate the challenges using examples, hypothetical or actual. 
  - [ ] Learn how to write on own computer and push commits to Github. 
  - [ ] Continue developing the list of questions I have about our project.
 # Jan 02-05, 2018
