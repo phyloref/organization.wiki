@@ -1,4 +1,9 @@
 Page for setting goals and tracking project progress, updated weekly
+# Jan 08-12, 2018
+## Guanyang's updates 
+## Guanyang's goals of the week
+ - [ ] Concept Taxonomy critique
+   - [ ] Drill down to two particular issues: why Berendsohn 
 
 # Jan 02-05, 2018
 ## Guanyang's goals:
