@@ -8,7 +8,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 * Read Introduction and some of the M&M of [Franz et al](https://www.biorxiv.org/content/early/2017/12/14/233973)'s latest manuscript on reconciling two bird phylogenies, which feels more or less like another test case of running Euler/X. The authors claim at least two major conceptual advances: concept congruences at higher-level can be attained in spite of non-overlapping taxon sampling and diverging perspectives can be reconciled and verbalized, which according to the authors is a more powerful method/language for integrating evolving phylogenomic research. 
 
-**This week's goals**
+**This week's goals:**
  - [ ] Continue developing the concept taxonomy critique
    - [ ] Develop a more thorough analysis on two particular issues: (1) why Berendsohn and Kennedy's concept taxonomy models did not get widely used in specimen databases? The history appears to be not well documented. I might have to approach Berendsohn himself for a direct conversation. Not a huge priority, though (meaning that the critique can still be developed even I fail to present a full historical analysis of Berendsohn's concept taxonomy). (2) For each of the perceived challenges facing concept taxonomy that I have outlined, I would like to expand the writing to something more substantial. What I have is somewhat superficial and constitute opinions, rather than a critique. More specifically, I will need to illustrate the challenges using examples, hypothetical or actual.
  - [ ] Learn how to write on own computer and push commits to Github. 
