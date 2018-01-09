@@ -1,7 +1,10 @@
 Page for setting goals and tracking project progress, updated weekly
 # Jan 08-12, 2018
 ## Guanyang's updates and this week's goals
-**Updates:** I re-read some of Berendsohn's writings and also took a closer look at his two database models -- [IOPI](http://ww2.bgbm.org/IOPI/gpc/default.asp) and [MoReTax](http://www.bgbm.org/biodivinf/Projects/MoreTax/default.htm), which used concept taxonomy. The former is like a checklist, but occurrences of a name from different sources (taxonomic concepts, essentially) are curated separately and there are some concept relationship statements. It also links out to other databases, but only via name strings (not concepts). The second model describes concept relationships in a more sophisticated way and how the "transmittability of linked information" could be achieved (a kind of data integration, I suppose). I was in the process of summarizing these findings. I would like to do a bit more, but not too much, investigation on if and how these data models were used.
+**Updates:** 
+* I re-read some of Berendsohn's writings and also took a closer look at his two database models -- [IOPI](http://ww2.bgbm.org/IOPI/gpc/default.asp) and [MoReTax](http://www.bgbm.org/biodivinf/Projects/MoreTax/default.htm), which used concept taxonomy. The former is like a checklist, but occurrences of a name from different sources (taxonomic concepts, essentially) are curated separately and there are some concept relationship statements. It also links out to other databases, but only via name strings (not concepts). The second model describes concept relationships in a more sophisticated way and how the "transmittability of linked information" could be achieved (a kind of data integration, I suppose). I was in the process of summarizing these findings. I would like to do a bit more, but not too much, investigation on if and how these data models were used.
+
+I started 
 
 **Goals**
  - [ ] Concept Taxonomy critique
