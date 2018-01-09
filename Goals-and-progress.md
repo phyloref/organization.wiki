@@ -1,7 +1,7 @@
 Page for setting goals and tracking project progress, updated weekly
 # Jan 08-12, 2018
 ## Guanyang's updates and this week's goals
-**Updates:** I re-read some of Berendsohn's writings and also took a closer look at his two database models [(IOPI)](http://ww2.bgbm.org/IOPI/gpc/default.asp) and Mo in which concept taxonomy was used. I feel I am getting a better understanding of his database models, which should help me understand why 
+**Updates:** I re-read some of Berendsohn's writings and also took a closer look at his two database models -- [IOPI](http://ww2.bgbm.org/IOPI/gpc/default.asp) and [MoReTax](http://www.bgbm.org/biodivinf/Projects/MoreTax/default.htm), which used concept taxonomy. 
 
 **Goals**
  - [ ] Concept Taxonomy critique
