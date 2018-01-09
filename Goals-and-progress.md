@@ -4,13 +4,16 @@ Page for setting goals and tracking project progress, updated weekly
 **Updates:** 
 * I re-read some of Berendsohn's writings and also took a closer look at his two database models -- [IOPI](http://ww2.bgbm.org/IOPI/gpc/default.asp) and [MoReTax](http://www.bgbm.org/biodivinf/Projects/MoreTax/default.htm), which used concept taxonomy. The former is like a checklist, but occurrences of a name from different sources (taxonomic concepts, essentially) are curated separately and there are some concept relationship statements. It also links out to other databases, but only via name strings (not concepts). The second model describes concept relationships in a more sophisticated way and how the "transmittability of linked information" could be achieved (a kind of data integration, I suppose). I was in the process of summarizing these findings. I would like to do a bit more, but not too much, investigation on if and how these data models were used.
 
-I started 
+* I started writing down my questions and thoughts about our project, but also more generally about taxonomy and biodiversity data integration. Link to the doc will be shared via email.
+
+* Started reading Franz et al's latest manuscript on reconciling two bird phylogenies, which feels more or less like another test case of running Euler/X. 
 
 **Goals**
  - [ ] Concept Taxonomy critique
-   - [ ] Develop a more thorough analysis on two particular issues: (1) why Berendsohn and Kennedy's concept taxonomy models did not get widely used in specimen databases? The history appears to be not well documented. I might have to approach Berendsohn himself for a direct conversation. Not a huge priority, though (meaning that the critique can still be developed even I fail to present a full historical analysis of Berendsohn's concept taxonomy). (2) For each of the perceived challenges facing concept taxonomy that I have outlined, I would like to expand the writing to something more substantial. More specifically, I will need to I will need to illustrate the challenges using examples, hypothetical or actual. 
+   - [ ] Develop a more thorough analysis on two particular issues: (1) why Berendsohn and Kennedy's concept taxonomy models did not get widely used in specimen databases? The history appears to be not well documented. I might have to approach Berendsohn himself for a direct conversation. Not a huge priority, though (meaning that the critique can still be developed even I fail to present a full historical analysis of Berendsohn's concept taxonomy). (2) For each of the perceived challenges facing concept taxonomy that I have outlined, I would like to expand the writing to something more substantial. What I have is somewhat superficial and constitute opinions, rather than a critique. More specifically, I will need to illustrate the challenges using examples, hypothetical or actual.
  - [ ] Learn how to write on own computer and push commits to Github. 
  - [ ] Continue developing the list of questions I have about our project.
+
 # Jan 02-05, 2018
 ## Guanyang's goals:
  - [ ] Continue writing the critique of Concept Taxonomy, more specifically,
