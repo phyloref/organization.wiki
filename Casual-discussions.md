@@ -1,6 +1,10 @@
 # Jan 10, 2018 (Wed) Gaurav and Guanyang
-* Phylorefernecing exploration studies - (1) Apply definitions used in Cantino et al. to later published plant phylogenies. (2) Apply phyloreferences in Campanulaceae.
-
+* Phylorefernecing 'test cases' - (1) Apply definitions used in Cantino et al. to later published plant phylogenies. (2) Apply phyloreferences in Campanulaceae; start with a manageable group. 
+* Linnaeus dissociated meaning from names through binomial nomenclature - has this been discussed in the literature?
+* The use of binomial nomenclature provided the freedom for biologists to study and write about organisms in their own language.
+* Since when did biologists/taxonomists start having a notion that there is a natural order of organisms? Before Darwin? 
+* Phyloreference data models or computational tools need to be biologically meaningful and practically useful.
+* Guanyang needs to articulate what uses or desirable capabilities that biologists would like to have and that we could help them realize? This will go outside the theoretical framework of phylocode. Need to do this in writing.
 
 # Jan 08, 2018 Gaurav and Guanyang
 
