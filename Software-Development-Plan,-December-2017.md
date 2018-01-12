@@ -198,7 +198,7 @@ This curation tool will allow journal articles containing phylogenetic clade def
 ### Specific aims met (0/1):
  - [ ] (Specific Aim 2b) Literature extraction of phylogenetic definitions
 
-## Phylogeny to OWL conversion tool (phylo2owl)
+## Phylogeny to OWL conversion tool
 
 phylo2owl will allow phylogenies to be converted into OWL, keeping as many annotations and labels as possible.
 
