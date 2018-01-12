@@ -29,3 +29,46 @@ The component statuses listed above are in the following sequence:
   4. **In development**: the prototype is being expanded to a fully documented, well-designed software program.
   5. **Testing**: a potential release is ready and is being tested by users inside and outside the project. A comprehensive test suite might be added at this stage.
   6. **Complete**: all planned development has taken place, the software has been tested and has been used by users outside of the project.
+
+
+# Goals and specific aims from the project proposal
+> Entirely moved to https://github.com/phyloref/organization/wiki/Project-aims-and-goals
+
+The following goals of the Phyloreferencing project were listed in [the project proposal](https://doi.org/10.6084/m9.figshare.1401984.v1) (pg 3):
+
+1. **A specification for encoding phyloreferences and phylogenies in OWL**.
+   1. We will specify and test templates and a supporting ontology for constructing phyloreferences in OWL, guided by phylogenetic definitions used in the literature.
+      - Part of the [Phyloreferencing test suite](#phyloreferencing-test-suite).
+   2. In parallel, we will develop a model and an automatic transformation tool for representing phylogenies in OWL such that phyloreferences can be resolved by OWL reasoning.
+      - Part of the [Phyloreference curation tool](#phyloreference-curation-tool).
+
+2. **An OWL ontology of vetted phyloreferences**. 
+   1. To ground-proof the specification, we will create a tool to transform the published phylogenetic definitions contained in the RegNum database to an OWL ontology of phyloreferences.
+      - Part of the [Phyloreference interface for Regnum](#phyloreference-interface-for-regnum).
+   2. We will also supplement the RegNum content with phylogenetic definitions culled from the angiosperm (flowering plants) systematics literature.
+      - Part of the [Phyloreference interface for Regnum](#phyloreference-interface-for-regnum).
+
+3. **A proof-of-concept application for utility and correctness of phyloreferences**. 
+   1. Using a comprehensive phylogenetic tree for angiosperms and the previously curated phyloreferences, we will create an online application that uses OWL reasoning to allow users to query the tree using phyloreferences, and to find phyloreferences based on chosen nodes of the tree.
+      - Part of the [Phyloreference navigator and query tool](#phyloreference-navigator-and-query-tool).
+
+4. **A proof-of-concept application for navigating large-scale data resources**. 
+   1. We will extend the proof-of-concept application to allow users to query and navigate EOL with phyloreferences, using the full synthetic Open Tree of Life.
+      - Part of the [Phyloreference navigator and query tool](#phyloreference-navigator-and-query-tool).
+
+The [project proposal](https://doi.org/10.6084/m9.figshare.1401984.v1) also includes a list of 12 specific aims (pg 13). These are:
+
+ 1. (1a) Development of phyloreferencing ontology
+ 2. (1b) Specification for ontology-based phyloreference construction
+ 3. (1c) Tool for converting phylogenies into OWL ontologies
+ 4. (2a) Ontology-based interface for RegNum
+ 5. (2b) Literature extraction of phylogenetic definitions
+ 6. (2c) Tool for transforming RegNum content to OWL
+ 7. (3) Webapp for querying of large tree with phyloreferences
+ 8. (4a) Algorithm to map between tree terminal nodes and taxonomies
+ 9. (4b) Algorithm to map between tree internal nodes and taxonomies
+ 10. Test cases, software testing, query result vetting
+ 11. Development of online instructional module
+ 12. Development of Museum exhibit
+
+I listed the first nine nine specific aims under the descriptions of individual user components below. The final three specific aims are unrelated to any one software tool, and so are not included in this development plan.
