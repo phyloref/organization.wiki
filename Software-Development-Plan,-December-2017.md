@@ -122,3 +122,108 @@ A specification that describes how phyloreferences can be defined conceptually a
    - [ ] Provide a simple, one-sentence phylogenetic clade definition in OWL
    - [ ] Provide definitions for clades within and around polyphyletic species
    - [ ] Provide definitions for unnamed phylotypes for “dark taxa”, such as bacteria and viruses
+
+# Deliverables: Software tools
+
+## Phyloreference navigator and query tool
+
+Our overall goal is the development of a graphical tool that can be used to demonstrate the value of phyloreferencing when compared with current approaches. It will be a single, online tool that will allow users to:
+
+ 1. Construct phyloreferences by indicating internal and external specifiers,
+ 2. Provide validation of phyloreferences to identify common mistakes or help determine why a failing phyloreference has failed,
+ 3. Match custom phylogenies against constructed phyloreferences or against the phyloreferences included into the Phyloreferencing test suite, and
+ 4. Match custom and included phyloreferences against the Open Tree of Life.
+
+While we have had some success is reasoning on-the-fly over small-to-medium sized phylogenies, demonstration phylogenies and phyloreferences will probably be prereasoned.
+
+### Gaurav’s stories (0/14):
+ - [ ] As a biologist looking to contextualize a particular phylogeny, I would like to be able to annotate it with all known matching phyloreferences in our database.
+ - [ ] As a biologist looking to make it easier for readers to navigate my large phylogenies, I would like to be able to annotate phyloreferences on large phylogenies.
+ - [ ] As a biologist looking to navigate and annotate the Open Tree of Life, I would like to be able to:
+   - [ ] apply phyloreferences on the Open Tree of Life synthetic tree.
+ - [ ] As a person familiar with some species but not their higher taxonomy, I would like to be able to:
+   - [ ] navigate it by using specifiers directly, e.g. “highlight clade containing Panthera tigris but excluding Panthera leo”.
+   - [ ] identify pages on the Encyclopedia of Life corresponding to the tips matching by a particular phyloreference, i.e. which species are included within a particular clade
+   - [ ] identify pages on the Encyclopedia of Life corresponding to the internal node matched by a phyloreference, i.e. which taxon does this clade correspond most closely to
+ - [ ] As a person unfamiliar with phyloreferences:
+   - [ ] Constructing phyloreferences should be an easy process to get started, i.e. with step-by-step guidance
+   - [ ] Constructing phyloreferences should be easy and quick to carry out once you are familiar with the system
+ - [ ] As an ontologist, I would like to be able to:
+   - [ ] view the OWL representation of a phyloreference with syntax highlighting, likely in Manchester or Turtle formats
+   - [ ] export the OWL representation of a phylogeny as RDF/XML
+   - [ ] export the OWL representation of a phyloreference as RDF/XML
+ - [ ] As a user with limited time, I would like: 
+   - [ ] phylogenies to be annotated very quickly, or a submission system that e-mails me once my job is complete
+   - [ ] approaches involving pre-reasoning phyloreferences to be compared with approaches in which reasoning occurs on-the-fly, possibly in OWL2-EL rather than OWL2-DL
+
+### Specific aims met (0/6):
+ - [ ] (Specific Aim 3) Webapp for querying of large tree with phyloreferences (specifically, a large tree of angiosperms)
+ - [ ] (Specific Aim 4a) Algorithm to map between tree terminal nodes and taxonomies
+ - [ ] (Specific Aim 4b) Algorithm to map between tree internal nodes and taxonomies
+ - [ ] (Goal 3a) Using a comprehensive phylogenetic tree for angiosperms and the previously curated phyloreferences, we will create an online application that uses OWL reasoning to allow users to query the tree using phyloreferences, and to find phyloreferences based on chosen nodes of the tree.
+ - [ ] (Goal 4a) We will extend the proof-of-concept application to allow users to query and navigate EOL with phyloreferences, using the full synthetic Open Tree of Life.
+ - [ ] Demonstrate the results of querying the tree by using it to navigate the Encyclopedia of Life
+
+## Phyloreferencing test suite
+
+The phyloreferencing test suite consists of individual test suites consisting of groups of phyloreferences and phylogenies. The phylogenies have been annotated to indicate which nodes we expect will be resolved by each phyloreference. The test suite resolves the phyloreferences on the provided phylogenies and tests whether they resolve to the expected nodes. Since it acts as a test suite for the ontology itself, the definitive copy of the ontology should be stored with the test suite. The test suite will provide us with three main outputs:
+
+ 1. A set of curated, documented phyloreferences side-by-side with phylogenies upon which they resolve,
+ 2. A set of phyloreferences that we can include in the Phyloreferencing navigator and query tool, providing pre-created phyloreferences that can be resolved against custom phylogenies or against the Open Tree of Life synthetic tree, and
+ 3. A regression testing platform that will detect if later changes to our software or ontology cause previously defined phyloreferences to fail or to resolve incorrectly.
+
+### User stories (0/5):
+ - [ ] As someone curious about phyloreferences, I would:
+   - [ ] like a “worked example”  showing how phyloreferences can be constructed, documented and published.
+   - [ ] like information on how many phyloreferences are part of our test suite, which branches of the tree of life are covered, and whether all current phyloreferences passed all tests
+ - [ ] As an ontologist, I would like to:
+   - [ ] download the entire OWL test suite as an ontology in RDF/XML
+   - [ ] download a small subset of the OWL test suite as an ontology in RDF/XML
+ - [ ] As a developer, I would like every existing curated phyloreference to be tested every time our ontology changes.
+
+### Specific aims met (0/1):
+ - [ ] (Goal 1a) We will specify and test templates and a supporting ontology for constructing phyloreferences in OWL, guided by phylogenetic definitions used in the literature.
+
+## Phyloreference curation tool
+
+This curation tool will allow journal articles containing phylogenetic clade definitions to be curated and added to the test suite. It will essentially act as a graphical editor to the JSON files in the Phyloreferencing test suite. Ideally, it will allow interactive editing of phyloreferences with immediate information on whether the phyloreference matched and why it failed.
+
+### User stories (0/4):
+ - [ ] As a busy curator, I would like:
+   - [ ] Phyloreferences to be added quickly and with minimal metadata
+   - [ ] An interactive mode in which phyloreferences can be immediately executed and fixed
+   - [ ] Checklists to ensure that all necessary metadata were incorporated
+ - [ ] As a developer, I would like to use this tool to prototype the Phyloreference navigator and query tool and to provide initial feedback on phyloreference-related user experience
+
+### Specific aims met (0/1):
+ - [ ] (Specific Aim 2b) Literature extraction of phylogenetic definitions
+
+## Phylogeny to OWL conversion tool (phylo2owl)
+
+phylo2owl will allow phylogenies to be converted into OWL, keeping as many annotations and labels as possible.
+
+### User stories (1/4):
+ - [ ] As a user of command line tools, 
+   - [ ] I should be able to install phylo2owl from the command line using `pip install`.
+   - [ ] I should be able to read documentation about this tool by running `man phylo2owl`.
+   - [x] I should be able to read documentation about this tool by running `phylo2owl --help`.
+ - [ ] As a software engineer, I would like to prevent code reuse by refactoring phylo2owl to use the Phyloreferencing Python library.
+
+### Specific aims met (1/4):
+ - [ ] (Goal 1b) In parallel, we will develop a model and an automatic transformation tool for representing phylogenies in OWL such that phyloreferences can be resolved by OWL reasoning.
+ - [ ] (Specific Aim 1c) Tool for converting phylogenies into OWL ontologies
+ - [x] Should be able to convert Newick, Nexus and NeXML input files.
+ - [ ] Should have its own test suite
+
+## Phyloreference interface for Regnum
+
+This tool provides close integration between Regnum, an online database of phylogenetic clade definitions, and our toolset. In particular, it is designed to facilitate the conversion of phyloreferences into OWL representations in the Phyloreference curation tool, where phyloreferences could be curated for inclusion into the test suite. This will probably involve making changes to Regnum to bring them more in line with the Phyloreferencing specification, which will be based on the Phenex phenotype curation tool and the Hymenoptera Anatomy Ontology (HAO) project.
+
+### User stories (0/0):
+ - [ ] *None so far*
+
+### Specific aims met (0/3):
+ - [ ] (Specific Aim 2a) Ontology-based interface for RegNum
+ - [ ] (Specific Aim 2c) Tool for transforming RegNum content to OWL
+   - [ ] (Goal 2a) To ground-proof the specification, we will create a tool to transform the published phylogenetic definitions contained in the RegNum database to an OWL ontology of phyloreferences. 
+ - [ ] (Goal 2b) We will also supplement the RegNum content with phylogenetic definitions culled from the angiosperm (flowering plants) systematics literature.
