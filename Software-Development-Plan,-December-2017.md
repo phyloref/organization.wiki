@@ -12,14 +12,14 @@ These project goals can be broken down into a series of software components. I s
 
 | Component                               | Status         | Specific aims | User stories | Complete by  |
 | --------------------------------------- | -------------- | ------------- | ------------ | ------------ |
-| Phyloreferencing test suite             | In development | 0/5           | 0/1          | January 2018 |
-| Phyloreferencing Python library         | In development | 3/6           | 2/5          | January 2018 |
-| Phyloreferencing Java library           | Prototyping    | 2/4           | 0/3          | January 2018 |
-| Phylogeny to OWL conversion tool        | In development | 1/4           | 1/4          | January 2018 |
-| Phyloreferencing specification          | Prototyping    | 4/22          | 0/12         | March 2018   |
-| Phyloreference curation tool            | → January 2018 | 0/4           | 0/1          | March 2018   |
-| Phyloreference interface for Regnum     | → March 2018   | 0/0           | 0/3          | July 2018    |
-| Phyloreference navigator and query tool | → March 2018   | 0/6           | 0/14         | July 2018    |
+| [Phyloreferencing test suite](#phyloreferencing-test-suite) | In development | 0/5           | 0/1          | January 2018 |
+| [Phyloreferencing Python library](#phyloreferencing-python-library) | In development | 3/6           | 2/5          | January 2018 |
+| [Phyloreferencing Java library](#phyloreferencing-java-library) | Prototyping    | 2/4           | 0/3          | January 2018 |
+| [Phylogeny to OWL conversion tool](#phylogeny-to-owl-conversion-tool) | In development | 1/4           | 1/4          | January 2018 |
+| [Phyloreferencing specification](#phyloreferencing-specification) | Prototyping    | 4/22          | 0/12         | March 2018   |
+| [Phyloreference curation tool](#phyloreference-curation-tool) | → January 2018 | 0/4           | 0/1          | March 2018   |
+| [Phyloreference interface for Regnum](#phyloreference-interface-for-regnum) | → March 2018   | 0/0           | 0/3          | July 2018    |
+| [Phyloreference navigator and query tool](#phyloreference-navigator-and-query-tool) | → March 2018   | 0/6           | 0/14         | July 2018    |
 
 The component statuses listed above are in the following sequence:
 
@@ -227,3 +227,41 @@ This tool provides close integration between Regnum, an online database of phylo
  - [ ] (Specific Aim 2c) Tool for transforming RegNum content to OWL
    - [ ] (Goal 2a) To ground-proof the specification, we will create a tool to transform the published phylogenetic definitions contained in the RegNum database to an OWL ontology of phyloreferences. 
  - [ ] (Goal 2b) We will also supplement the RegNum content with phylogenetic definitions culled from the angiosperm (flowering plants) systematics literature.
+
+# Deliverables: Software libraries
+
+## Phyloreferencing Java library
+
+Because of its integration with OWLAPI, the Java library can reason over ontologies to resolve phyloreferences. The library can therefore provide wrappers around that functionality, including identifying phyloreferences in an OWL ontology, resolving those phyloreferences to nodes, and reporting nodes that failed to resolve correctly. It may later include improved debugging tools and optimizations that allow for processing large phylogenies efficiently. While this library currently includes a command-line tool, jphyloref, this is not currently intended as a final product except as a part of other tools.
+
+### User stories (2/4):
+ - [ ] As a software developer, I should be able to:
+   - [x] Load and reason over an OWL ontology in RDF/XML.
+   - [x] Identify nodes resolved by phyloreferences.
+   - [ ] Through abstraction, work directly with Phylogenies, Phyloreferences, Specifiers and other phyloreferencing elements.
+   - [ ] Determine why a phyloreference failed to resolve: check all its specifiers, identify cases where a “phyloreference” matched multiple nodes, and other common failure causes.
+
+### Specific aims met (0/3):
+ - [ ] Provides a complete level of abstraction to phyloreferences in OWL ontologies
+ - [ ] Is thoroughly documented
+ - [ ] Includes a test suite
+
+## Phyloreferencing Python library
+
+Given the difficulty of carrying out OWL reasoning in Python, this library is designed to be used to read and understand JSON files describing a test case with annotated phylogenies and phyloreferences. The phylogenies can be read as Newick, Nexus or NeXML formats, thanks to DendroPy. It contains the code required to convert phylogenies and phyloreferences into OWL representations, so that eventually phylo2owl will essentially be just a command line wrapper for this library.
+ 
+### User stories (2/5):
+ - [x] A software developer should be able to read a Phyloreference test suite written in JSON into memory.
+ - [x] A software developer should be able to export the Phyloreference test suite as OWL in JSON-LD.
+ - [ ] A software developer should be able to list all the phylogenies and phyloreferences in a test suite.
+ - [ ] A software developer should be able to obtain a list of nodes within a phylogeny (even if via DendroPy).
+ - [ ] A software developer should be able to determine which nodes have been annotated as expected Phyloreference targets.
+
+### Specific aims met (3/6):
+ - [x] Reading JSON files describing a test case with annotated phylogenies and phyloreferences.
+ - [x] Reading phylogenies in Newick, Nexus or NeXML formats, thanks to DendroPy.
+ - [ ] Writing out JSON-LD files that contain:
+   - [x] The phylogenies, converted into an OWL representation, and
+   - [ ] The phyloreferences, converted into OWL expressions.
+ - [ ] Is thoroughly documented
+ - [ ] Includes a test suite
