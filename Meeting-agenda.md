@@ -1,10 +1,11 @@
 # *Upcoming*: January 17, 2017
 1. Scheduling virtual advisory board meeting during/after our f2f meeting (March 20-23)
-2. PhyloRegnum integration with Curation Tool
+2. First Duke University meeting debrief, based on [new blog post draft](https://github.com/phyloref/phyloref.github.io/pull/31).
+3. PhyloRegnum integration with Curation Tool
     * Key issue: we don't want to duplicate functionality between the Curation Tool and RegNum where it comes to curating phyloreferences in structured form 
     * Can RegNum meet our UI, API, and export needs for curating phyloreferences from the literature?
     * For example: the curation tool will produce JSON-LD content, which could potentially be ingested by RegNum. Should we modify RegNum to emit JSON-LD and turn the Curation Tool into a visualizer of JSON-LD rather than an editor?
-3. SPNHC-TDWG 2018: [Open call for symposia and workshops](http://mailchi.mp/8cc7ebd81c15/spnhc-tdwg-2018-open-call-for-symposia-and-workshops-proposals-due-24-january-2018)
+4. SPNHC-TDWG 2018: [Open call for symposia and workshops](http://mailchi.mp/8cc7ebd81c15/spnhc-tdwg-2018-open-call-for-symposia-and-workshops-proposals-due-24-january-2018)
     * Proposals due 24 January 2018
 
 # Wednesday, January 3, 2017
