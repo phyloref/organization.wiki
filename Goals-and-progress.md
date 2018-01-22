@@ -8,7 +8,7 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] Finalize TDWD symposium proposal. Contact potential speakers (if need to). *1 day*
  - [ ] For the Opentree-Phenoscape taxonomy mapping project, find one manageable but interesting fish group which fulfills the following criteria: 1) it has a phylogeny and/or the phylogeny has been updated, 2) that phylogeny has been used to study evolutionary questions, 3) taxonomic history of that group can be traced easily. Apply phyloreferences to this group. *2 days*
  - [ ] Finish writing the review on Berendsohn & Kennedy's approach on concept taxonomy. *2 days*
- - [ ] Understand the nature of phylogenetic clade definitions (intensional or ostensive). Stanford & Kitcher(http://faculty.sites.uci.edu/pkylestanford/files/2016/10/RefiningtheCausalTheoryofReference.pdf)
+ - [ ] Understand the nature of phylogenetic clade definitions (intensional or ostensive). Read [Ghiselin, 1984](https://www.jstor.org/stable/2413135?seq=1#page_scan_tab_contents), [Ghiselin, 1995](https://link.springer.com/content/pdf/10.1007/BF00852246.pdf), and [Rieppel, 2006](http://onlinelibrary.wiley.com/doi/10.1111/j.1096-0031.2006.00097.x/epdf). Skim [Stanford & Kitcher](http://faculty.sites.uci.edu/pkylestanford/files/2016/10/RefiningtheCausalTheoryofReference.pdf) 
 
 # Jan 16-19, 2018
 ## Guanyang's goals
