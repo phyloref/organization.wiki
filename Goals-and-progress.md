@@ -2,9 +2,13 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Jan 22-26, 2018
 ## Guanyang's updates and goals
-**Updates.** Met with Nico and had a conference call with Hilmar and clarified some issues regarding the design of use cases. I will focus on developing the Phenoscape project, mapping two different taxonomies. What I would also like to do is devise a dummy use case of phyloreferences. Prepared a TDWD 2018 symposium proposal. Other than those, I prioritized on a job phone interview last week, which took place on Jan 18 (Thur) and I think it went pretty well.
+**Updates.** Met with Nico and had a conference call with phyloref team. Discussed and clarified some issues regarding the design of use cases. It was agreed that outreach to Golife projects will be best done after we have a working tool and some worked out use cases. I will focus on further developing the Phenoscape project, i.e., mapping two different taxonomies, but will do so from a phyloref perspective. What I would also like to do is devise dummy use cases of phyloreferences, which should demonstrate the range of expected applications and issues. I prepared a TDWD 2018 symposium proposal. Other than those, I prioritized on a job phone interview last week, and I think it went pretty well.
 
 **Goals.**
+ - [ ] Finalize TDWD symposium proposal. Contact potential speakers (if need to). *1 day*
+ - [ ] For the Opentree-Phenoscape taxonomy mapping project, find one manageable but interesting fish group which fulfills the following criteria: 1) it has a phylogeny and/or the phylogeny has been updated, 2) that phylogeny has been used to study evolutionary questions, 3) taxonomic history of that group can be traced easily. Apply phyloreferences to this group. *2 days*
+ - [ ] Finish writing the review on Berendsohn & Kennedy's approach on concept taxonomy. *2 days*
+ - [ ] Understand the nature of phylogenetic clade definitions (intensional or ostensive).
 
 # Jan 16-19, 2018
 ## Guanyang's goals
