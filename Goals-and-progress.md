@@ -1,8 +1,13 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Jan 22-26, 2018
+## Guanyang's updates and goals
+Met with Nico and had a conference call with Hilmar and clarified some issues regarding the design of use cases. I will focus on developing the Phenoscape project, mapping two different taxonomies. What I would also like to do is devise a dummy use case of phyloreferences. Prepared a TDWD 2018 symposium proposal. Other than those, I prioritized on a job phone interview last week, which took place on Jan 18 (Thur) and I think it went pretty well.
+*Goals*
+
 # Jan 16-19, 2018
 ## Guanyang's goals
- - [ ] Preparing for phone interview
+ - [ ] Phone interview
  - [ ] Continue working on the open tree taxonomy project developed at Phenoscape hackathon
  - [x] TDWG symposium proposal/abstract 
 
