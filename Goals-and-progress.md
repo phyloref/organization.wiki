@@ -4,7 +4,7 @@ Page for setting goals and tracking project progress, updated weekly
 ## Guanyang's goals
  - [ ] Preparing for phone interview
  - [ ] Continue working on the open tree taxonomy project developed at Phenoscape hackathon
- - [ ] TDWG symposium proposal/abstract 
+ - [x] TDWG symposium proposal/abstract 
 
 ## Gaurav's goals
  - [ ] Get feedback on [the blog post from the Durham trip](https://github.com/phyloref/phyloref.github.io/pull/31).
