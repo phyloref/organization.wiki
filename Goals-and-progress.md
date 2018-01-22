@@ -12,7 +12,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Jan 16-19, 2018
 ## Guanyang's goals
- - [ ] Phone interview
+ - [x] Phone interview
  - [ ] Continue working on the open tree taxonomy project developed at Phenoscape hackathon
  - [x] TDWG symposium proposal/abstract 
 
