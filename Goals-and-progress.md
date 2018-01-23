@@ -29,7 +29,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 ## Gaurav's goals
  - [x] Get feedback on [the blog post from the Durham trip](https://github.com/phyloref/phyloref.github.io/pull/31).
- - [ ] Respond to Hilmar's feedback on [the curation workflow](https://github.com/phyloref/curation-workflow/pull/7#issuecomment-356185581) and [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28#issuecomment-356185571).
+ - [x] Respond to Hilmar's feedback on [the curation workflow](https://github.com/phyloref/curation-workflow/pull/7#issuecomment-356185581) and [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28#issuecomment-356185571).
  - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
    - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
  - [ ] Add support for identifying unmatched specifiers in the Curation Workflow: [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
