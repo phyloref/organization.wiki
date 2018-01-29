@@ -1,5 +1,19 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Jan 29 to Feb 2, 2018
+## Guanyang's updates and goals
+## Gaurav's goals
+ - [ ] _Outreach_
+   - [ ] Get a review and publish [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28)
+ - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+   - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
+     - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
+   - [ ] Add support for identifying unmatched specifiers in the Curation Workflow: [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
+     - Started work on this in [curation-workflow/report_unmatched_tu](https://github.com/phyloref/curation-workflow/tree/report_unmatched_tu) and [jphyloref/report_unmatched_tu](https://github.com/phyloref/jphyloref/tree/report_unmatched_tu), but requires better error reporting from the add-labels.py script before this is done.
+ - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
+   - [ ] Add support for editing specifiers to the Curation Tool
+   - [ ] Get a review of a position description on why we are not making a decision on PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
+
 # Jan 22-26, 2018
 ## Guanyang's updates and goals
 **Updates.** Met with Nico and had a conference call with phyloref team. Discussed and clarified some issues regarding the design of use cases. It was agreed that outreach to Golife projects will be best done after we have a working tool and some worked out use cases. I will focus on further developing the Phenoscape project, i.e., mapping two different taxonomies, but will do so from a phyloref perspective. What I would also like to do is devise dummy use cases of phyloreferences, which should demonstrate the range of expected applications and issues. I prepared a TDWD 2018 symposium proposal. Other than those, I prioritized on a job phone interview last week, and I think it went pretty well.
@@ -14,10 +28,10 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] _Outreach_
    - [x] Publish [the blog post from the Durham trip](https://github.com/phyloref/phyloref.github.io/pull/31)
    - [ ] Finish and publish [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28)
-   - [ ] Ensure that we get a good proposals in to the [call for symposia and workshops for the TDWG/SPNHC 2018 meeting](http://mailchi.mp/8cc7ebd81c15/spnhc-tdwg-2018-open-call-for-symposia-and-workshops-proposals-due-24-january-2018), **due January 29**.
+   - [x] Ensure that we get a good proposals in to the [call for symposia and workshops for the TDWG/SPNHC 2018 meeting](http://mailchi.mp/8cc7ebd81c15/spnhc-tdwg-2018-open-call-for-symposia-and-workshops-proposals-due-24-january-2018), **due January 29**.
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
-   - [ ] Start developing Curation Tool, version 0.1.
-   - [ ] Write up a position description on why we are not making a decision on PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
+   - [x] Start developing Curation Tool, version 0.1.
+   - [x] Write up a position description on why we are not making a decision on PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
      - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
