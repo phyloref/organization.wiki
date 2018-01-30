@@ -1,4 +1,10 @@
-# *Upcoming*: January 17, 2017
+# *Upcoming*: January 31, 2017
+1. Scheduling virtual advisory board meeting during/after our f2f meeting (March 20-23).
+2. Discuss plan for connecting with GoLife projects to extract real-life use-cases for phyloreferencing.
+3. Discuss whether we should attend either the [SSB conference, June 1-4, Columbus OH](https://eeob.osu.edu/ssb2018) or the [iDigBio conference, June 4-6, UC Berkeley](https://www.idigbio.org/content/registration-now-open-emerging-innovations-biodiversity-data).
+4. Feedback on the [Curation Tool](http://www.ggvaidya.com/curation-tool/) and the [Curation Tool Software Development Plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan).
+
+# January 17, 2017
 1. Scheduling virtual advisory board meeting during/after our f2f meeting (March 20-23)
 2. First Duke University meeting debrief, based on [new blog post draft](https://github.com/phyloref/phyloref.github.io/pull/31).
 3. Discuss plan for connecting with GoLife projects to extract real-life use-cases for phyloreferencing.
