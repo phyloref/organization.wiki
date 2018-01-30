@@ -1,6 +1,6 @@
 # *Upcoming*: January 31, 2017
 1. Scheduling virtual advisory board meeting during/after our f2f meeting (March 20-23).
-2. Roadmap for developing driving real-life use-cases for phyloreferencing.
+2. Roadmap for developing driving real-life use-cases for phyloreferencing. Open taxonomy project and Phyloregnum definitions mapping against OpenTree.
 3. Discuss whether we should attend either the [SSB conference, June 1-4, Columbus OH](https://eeob.osu.edu/ssb2018) or the [iDigBio conference, June 4-6, UC Berkeley](https://www.idigbio.org/content/registration-now-open-emerging-innovations-biodiversity-data).
 4. Feedback on the [Curation Tool](http://www.ggvaidya.com/curation-tool/) and the [Curation Tool Software Development Plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan).
 
