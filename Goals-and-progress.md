@@ -12,7 +12,7 @@ Page for setting goals and tracking project progress, updated weekly
      - Started work on this in [curation-workflow/report_unmatched_tu](https://github.com/phyloref/curation-workflow/tree/report_unmatched_tu) and [jphyloref/report_unmatched_tu](https://github.com/phyloref/jphyloref/tree/report_unmatched_tu), but requires better error reporting from the add-labels.py script before this is done.
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
    - [ ] Add support for editing specifiers to the Curation Tool
-   - [ ] Get a review of a position description on why we are not making a decision on PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
+   - [ ] Get a review of our [Curation Tool software development plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan), including the explanation for PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
 
 # Jan 22-26, 2018
 ## Guanyang's updates and goals
