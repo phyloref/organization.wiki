@@ -3,8 +3,8 @@ Page for setting goals and tracking project progress, updated weekly
 # Jan 29 to Feb 2, 2018
 ## Guanyang's updates and goals
 ## Gaurav's goals
- - [ ] _Outreach_
-   - [ ] Get a review and publish [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28)
+ - [x] _Outreach_
+   - [x] Get a review and publish [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28)
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
      - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
@@ -12,7 +12,7 @@ Page for setting goals and tracking project progress, updated weekly
      - Started work on this in [curation-workflow/report_unmatched_tu](https://github.com/phyloref/curation-workflow/tree/report_unmatched_tu) and [jphyloref/report_unmatched_tu](https://github.com/phyloref/jphyloref/tree/report_unmatched_tu), but requires better error reporting from the add-labels.py script before this is done.
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
    - [ ] Add support for editing specifiers to the Curation Tool
-   - [ ] Get a review of our [Curation Tool software development plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan), including the explanation for PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
+   - [x] Get a review of our [Curation Tool software development plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan), including the explanation for PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
 
 # Jan 22-26, 2018
 ## Guanyang's updates and goals
