@@ -1,4 +1,9 @@
 Page for setting goals and tracking project progress, updated weekly
+# Feb 05 to Feb 09, 2018
+## Guanyang's updates and goals
+I started looking at clade definitions stored in PhyloRegnum and explored the possibility of using those to retrieve clades from the Open Tree's synthetic tree. 
+ - [ ] Clade definitions in Phyloregnum. 
+ - [ ] Document issues, precisely, what is meant by clade.
 
 # Jan 29 to Feb 2, 2018
 ## Guanyang's updates and goals
