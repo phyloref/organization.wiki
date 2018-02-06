@@ -22,6 +22,7 @@ During last week, other than preparing the TDWG symposium abstract, I worked mai
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
    - [ ] Add support for editing specifiers to the Curation Tool
    - [x] Get a review of our [Curation Tool software development plan](https://github.com/phyloref/curation-tool/wiki/Curation-Tool-Development-Plan), including the explanation for PhyloRegnum/Curation Tool integration yet, and when we should make this decision.
+ - [x] Created an [ObservableHQ shared notebook](https://beta.observablehq.com/@gaurav/retrieving-an-open-tree-mrca-with-phylotree-js) for displaying the MRCA subtree for a set of taxa. This will be useful to play around with right now and is a first step towards Open Tree integration later in this project.
 
 # Jan 22-26, 2018
 ## Guanyang's updates and goals
