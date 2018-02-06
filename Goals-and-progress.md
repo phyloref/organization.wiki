@@ -1,9 +1,9 @@
 Page for setting goals and tracking project progress, updated weekly
 # Feb 05 to Feb 09, 2018
 ## Guanyang's updates and goals
-During the the past week, I started looking at clade definitions stored in PhyloRegnum and explored the possibility of using those to retrieve clades from the Open Tree's synthetic tree. Played with Open Tree's API to learn how to find the MRCA (most recent common ancestor) of a set of OTT ids, or a node in the synthetic tree. 
+During the the past week, I started looking at clade definitions stored in PhyloRegnum and explored the possibility of using those to retrieve clades from the Open Tree's synthetic tree. I played with Open Tree's API to learn how to find the MRCA (most recent common ancestor) of a set of OTT ids, or a node in the synthetic tree. It is possible to locate a clade using a set of internal specifier, but I will need to investigate further the relationship of the clade recovered from Open Tree and the one defined in the original publication. Just because a node in the Open Tree bears the same name as the original clade does not necessarily mean they are the "same" or congruent clade.
 
-For this and coming weeks, I hope to a concrete project that I can present at TDWG 2018. Abstract submission is [due on Mar 12](http://spnhc-tdwg2018.nz/abstract-submission/).
+For the coming weeks, I hope to a nail down a concrete project that I can present at TDWG 2018. This will be something along the line of reconciling taxonomy and phylogenies, using open tree and clade definitions. Abstract submission is [due on Mar 12](http://spnhc-tdwg2018.nz/abstract-submission/).
  - [ ] Retrieve clades from Open Tree based on clade definitions store in Phyloregnum. Document congruence and 
  - [ ] For the OTT-VTO matching project, drill down into the *Scleropages* problem.
  - [ ] (Unfinished goal from previous week) Understand the nature of phylogenetic clade definitions (e.g., intensional or ostensive). Read [Ghiselin, 1984](https://www.jstor.org/stable/2413135?seq=1#page_scan_tab_contents), [Ghiselin, 1995](https://link.springer.com/content/pdf/10.1007/BF00852246.pdf), and [Rieppel, 2006](http://onlinelibrary.wiley.com/doi/10.1111/j.1096-0031.2006.00097.x/epdf). Skim [Stanford & Kitcher](http://faculty.sites.uci.edu/pkylestanford/files/2016/10/RefiningtheCausalTheoryofReference.pdf)
