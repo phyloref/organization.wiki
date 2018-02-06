@@ -2,6 +2,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Jan 29 to Feb 2, 2018
 ## Guanyang's updates and goals
+During last week, other than preparing the TDWG symposium abstract, I worked mainly on the OTT (open tree taxonomy) project. I formulated research questions and started exploring study cases to address these questions. For this week, I'd like to continue working on this project. I plan to focus on three groups, Scleropages fishes, one group of insects (probably Reduviidae, which I'm rather familiar), and Campanulaceae (or Campanula). I think this project will illustrate the problems of matching phylogeny with taxonomy and make a plead for phylogenetically defined names. I will also document how the findings may inform phyloreferencing software development.
 ## Gaurav's goals
  - [x] _Outreach_
    - [x] Get a review and publish [the node-matching blog post](https://github.com/phyloref/phyloref.github.io/pull/28)
