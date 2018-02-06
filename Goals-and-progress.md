@@ -1,9 +1,11 @@
 Page for setting goals and tracking project progress, updated weekly
 # Feb 05 to Feb 09, 2018
 ## Guanyang's updates and goals
-I started looking at clade definitions stored in PhyloRegnum and explored the possibility of using those to retrieve clades from the Open Tree's synthetic tree. 
- - [ ] Clade definitions in Phyloregnum. 
- - [ ] Document issues, precisely, what is meant by clade.
+I started looking at clade definitions stored in PhyloRegnum and explored the possibility of using those to retrieve clades from the Open Tree's synthetic tree. Played with Open Tree's API to learn how to find the MRCA (most recent common ancestor) of a set of OTT ids, or a node in the synthetic tree. 
+For this and coming weeks, I hope to prepare for an abstract to be submitted to TDWG 2018 (due Mar 10)
+ - [ ] Retrieve clades from Open Tree based on clade definitions store in Phyloregnum. Document congruence and 
+ - [ ] For Dive down into the *Scleropages* problem.
+ - [ ] (Unfinished goal from previous week) Understand the nature of phylogenetic clade definitions (e.g., intensional or ostensive). Read [Ghiselin, 1984](https://www.jstor.org/stable/2413135?seq=1#page_scan_tab_contents), [Ghiselin, 1995](https://link.springer.com/content/pdf/10.1007/BF00852246.pdf), and [Rieppel, 2006](http://onlinelibrary.wiley.com/doi/10.1111/j.1096-0031.2006.00097.x/epdf). Skim [Stanford & Kitcher](http://faculty.sites.uci.edu/pkylestanford/files/2016/10/RefiningtheCausalTheoryofReference.pdf)
 
 # Jan 29 to Feb 2, 2018
 ## Guanyang's updates and goals
