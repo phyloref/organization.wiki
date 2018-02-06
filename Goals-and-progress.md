@@ -8,6 +8,15 @@ For the coming weeks, I hope to a nail down a concrete project that I can presen
  - [ ] For the OTT-VTO matching project, drill down into the *Scleropages* problem.
  - [ ] (Unfinished goal from previous week) Understand the nature of phylogenetic clade definitions (e.g., intensional or ostensive). Read [Ghiselin, 1984](https://www.jstor.org/stable/2413135?seq=1#page_scan_tab_contents), [Ghiselin, 1995](https://link.springer.com/content/pdf/10.1007/BF00852246.pdf), and [Rieppel, 2006](http://onlinelibrary.wiley.com/doi/10.1111/j.1096-0031.2006.00097.x/epdf). Skim [Stanford & Kitcher](http://faculty.sites.uci.edu/pkylestanford/files/2016/10/RefiningtheCausalTheoryofReference.pdf)
 
+## Gaurav's goals
+ - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+   - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
+     - Started work on this in [curation-workflow/specimen_matching](https://github.com/phyloref/curation-workflow/tree/specimen_matching), but ended up confusing myself. I think I've managed to unconfuse myself, so I should be able to implement this this week.
+   - [ ] Add support for identifying unmatched specifiers in the Curation Workflow: [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
+     - Started work on this in [curation-workflow/report_unmatched_tu](https://github.com/phyloref/curation-workflow/tree/report_unmatched_tu) and [jphyloref/report_unmatched_tu](https://github.com/phyloref/jphyloref/tree/report_unmatched_tu), but requires better error reporting from the add-labels.py script before this is done.
+ - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
+   - [ ] Add support for editing specifiers to the Curation Tool
+
 # Jan 29 to Feb 2, 2018
 ## Guanyang's updates and goals
 During last week, other than preparing the TDWG symposium abstract, I worked mainly on the OTT (open tree taxonomy) project. I formulated research questions and started exploring study cases to address these questions. For this week, I'd like to continue working on this project. I plan to focus on three groups, *Scleropages* fishes, one group of insects (probably Reduviidae, which I'm rather familiar), and Campanulaceae (or Campanula). I think this project will illustrate the problems of matching phylogeny with taxonomy and make a plead for phylogenetically defined names. I will also document how the findings may inform phyloreferencing software development.
