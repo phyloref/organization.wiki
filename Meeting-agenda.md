@@ -1,9 +1,9 @@
 # February 14, 2018
-1. Scheduling virtual advisory board meeting after our f2f meeting (March 20-23).
-2. Discuss TDWG 2018 [call for abstracts](https://tdwg.github.io/conferences/2018/call-for-abstracts).
-3. Management of terms and ontologies, with a focus on the [Testcase ontology](https://github.com/phyloref/curation-workflow/blob/develop/ontologies/phyloref_testcase.owl). In particular:
+1. Discuss TDWG 2018 [call for abstracts](https://tdwg.github.io/conferences/2018/call-for-abstracts).
+2. Management of terms and ontologies, with a focus on the [Testcase ontology](https://github.com/phyloref/curation-workflow/blob/develop/ontologies/phyloref_testcase.owl). In particular:
    - How do we maintain stable and in-development versions of the Testcase ontology? [phyloref/curation-workflow#14](https://github.com/phyloref/curation-workflow/issues/14)
    - How do we review the terms in the Testcase ontology and choose terms to formally recognize? [phyloref/curation-workflow#13](https://github.com/phyloref/curation-workflow/issues/13)
+3. Scheduling virtual advisory board meeting after our f2f meeting (March 20-23).
 
 # January 31, 2018
 1. Scheduling virtual advisory board meeting during/after our f2f meeting (March 20-23).
