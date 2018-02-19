@@ -1,4 +1,16 @@
 Page for setting goals and tracking project progress, updated weekly
+
+# Feb 19 to Feb 23, 2018
+## Guanyang's updates and goals
+
+## Gaurav's goals
+ - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
+   - [ ] Add support for editing specifiers to the Curation Tool
+ - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+   - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
+ - [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
+   - [ ] Write a reasoner than the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)).
+
 # Feb 12 to Feb 16, 2018
 ## Guanyang's updates and goals
 I queried clade definitions stored Phyloregnum against the Open Tree of Life (OTL), focusing on node-based definitions (based on internal specifiers). The results of the queries are recorded [here](https://docs.google.com/spreadsheets/d/1-DRIo3EWi5vfc415cDI7eH_FV8e767_0uOV9T6WCW-0/edit#gid=0). While most queries returned a clade (a node that represents the Most Recent Common Ancestor, or MRCA of the specifiers used in the query) in OTL with the same name as the clade definition, some returned a clade without a name, or a different name. An interesting case is Basidiomycota. A query using the four specifiers listed in Phyloregnum returned a clade (or MRCA) labeled as "[h2007-1](https://tree.opentreeoflife.org/opentree/argus/ottol@5584405/h2007-1)", which includes Basidiomycota, Ascomycota and Entorrhizomycota. After a bit of readings, I found out about what is going on here. *Entorrhiza casparyana* was formerly part of Basidiomycota, but it got classified into a recently proposed and named phylum "Entorrhizomycota" ([Bauer et al., 2015](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128183)), which is placed as the sister to Dikarya (Basidiomycota and Ascomycota). OTL reflects this taxonomic treatment and that phylogenetic relationship. A query using the four specifiers of the former, more broadly defined Basidiomycota should concern only two lineages in OTL, namely, the redefined, narrow Basidiomycota and the new phylum Entorrhizomycota, but not Ascomycota. Basidiomycota *s.s.* (*sensu strico*) and Entorrhizomycota formed a paraphyletic relationship with respect to Ascomycota, so the MRCA would have to be the node that has all three lineages as children, which is h2007-1 (no idea where that comes from). I can draw some simple trees to illustrate this, if you feel that may help with your understanding. 
@@ -18,8 +30,8 @@ For this week, I would like to continue doing the Phyloregnum queries. Besides d
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
    - [ ] Add support for editing specifiers to the Curation Tool
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
-   - [ ] Work on pull request tracking unmatched specifiers in the Curation Workflow [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
-   - [ ] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
+   - [x] Work on pull request tracking unmatched specifiers in the Curation Workflow [phyloref/curation-workflow#9](https://github.com/phyloref/curation-workflow/issues/9)
+   - [x] Add support for specimen matching to the Curation Workflow: [phyloref/curation-workflow#8](https://github.com/phyloref/curation-workflow/issues/8)
 
 # Feb 05 to Feb 09, 2018
 ## Guanyang's updates and goals
