@@ -2,14 +2,15 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
-I spent most of my efforts on digging into the case of Basidiomycota and organizing the TDWG2018 symposium. After some discussions within our project team and with Davide Hibbet, we may conclude that the same definition may resolve to clades with different compositions on different phylogenies. What might be the practical implications of this theoretical stance? What questions potential stakeholders (biologists, taxonomists, biodiversity researchers) of our phyloreferencing project might ask when presented with such a viewpoint? I think it will be worthwhile to investigate the following questions. (1) How does changing clade composition affect and data integration of organismal traits? (2) Node or branch-based definitions? (3) How  clade compositions? With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*. I will need to compose clade definitions for this group.    
+I spent most of my efforts on digging into the case of Basidiomycota and organizing the TDWG2018 symposium. After some discussions within our project team and with Davide Hibbet, we may conclude that the same definition may resolve to clades with different compositions on different phylogenies. We assert that the clade definition remains unchanged. What might be the practical implications of this theoretical stance? What questions potential stakeholders (biologists, taxonomists, biodiversity researchers) of our phyloreferencing project might ask when presented with such a viewpoint? More generally, how does phyloreferencing drive better systematics and biodiversity research? I think it will be worthwhile to investigate the following questions. (1) How does changing clade composition affect data integration of organismal traits? (2) How should a clade name be used on different phylogenies? (3) Node and branch-based definitions of the same name may resolve to different clades. What are the philosophical and empirical bases for composing a definition? (4) Can phyloreferencing facilitate comparison of clade compositions? I would welcome any comments on those questions, especially regarding how they may drive the development of actual phyloreferencing use cases.
 
-For this week, I am going to focus on TDWG organizing as well as preparing for a talk abstract(s) for that meeting. 
+For this week, I am going to focus primarily on TDWG organizing as well as preparing for a talk abstract(s) for that meeting. 
  - [ ] TDWG2018 organizing - conference call, distribute funding application form and invite speakers.
  - [ ] TDWG2018 abstract preparation. Some possible presentation topics:
     - [ ] Phylogenetic  to biodiversity databases.
     - [ ] OTT/VTO/GBIF taxonomy matching and phylogeny-driven data integration.
-    - [ ] 
+    - [ ] Closing the gap between data with knowledge - how do we know biodiversity data represents new knowledge?
+ - [ ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*. I will need to compose clade definitions for this group and apply them on phylogenies.
 
 ## Gaurav's goals
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
