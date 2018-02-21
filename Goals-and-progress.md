@@ -7,10 +7,10 @@ I spent most of my efforts on digging into the case of Basidiomycota and organiz
 For this week, I am going to focus primarily on TDWG organizing as well as preparing for a talk abstract(s) for that meeting. 
  - [ ] TDWG2018 organizing - conference call, distribute funding application form and invite speakers.
  - [ ] TDWG2018 abstract preparation. Some possible presentation topics:
-    - [ ] Integrate phylogenetic information into biodiversity databases.
     - [ ] OTT/VTO/GBIF taxonomy matching and phylogeny-driven data integration.
+    - [ ] Integrate phylogenetic information into biodiversity databases.
     - [ ] Rank-free taxonomy in biodiversity databases.
-    - [ ] Closing the gap between data with knowledge - how do we know biodiversity data represents new knowledge?
+    - [ ] Closing the gap between data and knowledge - how do we know biodiversity data represents new knowledge?
  - [ ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*.
 
 ## Gaurav's goals
