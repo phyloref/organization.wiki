@@ -10,7 +10,7 @@ For this week, I am going to focus primarily on TDWG organizing as well as prepa
     - [ ] OTT/VTO/GBIF taxonomy matching and phylogeny-driven data integration.
     - [ ] Integrate phylogenetic information into biodiversity databases.
     - [ ] Rank-free taxonomy in biodiversity databases.
-    - [ ] Closing the gap between data and knowledge - how do we know biodiversity data represents new knowledge?
+    - [ ] Closing the gap between data and knowledge - how do we discover new natural history knowledge in biodiversity data?
  - [ ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*.
 
 ## Gaurav's goals
