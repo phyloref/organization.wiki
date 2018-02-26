@@ -4,9 +4,9 @@ Page for setting goals and tracking project progress, updated weekly
 ## Guanyang's updates
  - [ ] Briefly 
  - [ ] Met with co-organizers online and finalized draft to call for TDWG abstracts
- - [ ] Read Hillis & Wilcox (2005)[https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub]
+ - [ ] Read [Hillis & Wilcox (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) and [Hillis (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306003083?via%3Dihub)
  - [ ] Met with David Hillis and talked about Phyloreferencing and other aspects of phylogenetic nomenclature.
- - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize collections
+ - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize collections. See it on [Facebook](https://www.facebook.com/GYZhang1/posts/10155999550332667?pnref=story) and Twitter.
 # Goals
 
 # Feb 19 to Feb 23, 2018
