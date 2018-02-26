@@ -1,5 +1,14 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Feb 26 to Mar 02, 2018
+## Guanyang's updates
+ - [ ] Briefly 
+ - [ ] Met with co-organizers online and finalized draft to call for TDWG abstracts
+ - [ ] Read Hillis & Wilcox (2005)[https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub]
+ - [ ] Met with David Hillis and talked about Phyloreferencing and other aspects of phylogenetic nomenclature.
+ - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize collections
+# Goals
+
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
 I spent most of my efforts on digging into the case of Basidiomycota and organizing the TDWG2018 symposium. After some discussions within our project team and with David Hibbet, we may conclude that the same definition may resolve to clades with different compositions on different phylogenies. We assert that the clade definition remains unchanged. What might be the practical implications of this theoretical stance? What questions potential stakeholders (biologists, taxonomists and biodiversity researchers) of our phyloreferencing project might ask when presented with such a viewpoint? More generally, how does phyloreferencing enable better systematics and biodiversity research, while the theoretical underpinning diverges quite significantly from "traditional" thinking? To explore those issues, it will be worthwhile to investigate the following questions. (1) How does changing clade composition affect data integration of organismal traits? (2) How should a clade name be used on different phylogenies? (3) Node and branch-based definitions of the same name may resolve to different clades. What are the philosophical and empirical bases for composing a definition and choosing between the two methods? (4) Can phyloreferencing facilitate comparison of clade compositions? I would welcome any comments on those questions, especially regarding how they may drive the development of actual phyloreferencing use cases.
