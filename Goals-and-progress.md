@@ -1,12 +1,12 @@
 Page for setting goals and tracking project progress, updated weekly
 
 # Feb 26 to Mar 02, 2018
-## Guanyang's updates
- - [ ] Briefly 
- - [ ] Met with co-organizers online and finalized draft to call for TDWG abstracts
+## Guanyang
+# updates
+ - [ ] Met with co-organizers online, finalized draft to call for TDWG abstracts and distributed it via [Evoldir](http://life.mcmaster.ca/~brian/evoldir/Conferences/NewZealand.TDWG2018_Phylogenetics.Aug25-Sep02), Taxacom and Twitter.
  - [ ] Read [Hillis & Wilcox (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) and [Hillis (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306003083?via%3Dihub)
- - [ ] Met with David Hillis and talked about Phyloreferencing and other aspects of phylogenetic nomenclature.
- - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize collections. See it on [Facebook](https://www.facebook.com/GYZhang1/posts/10155999550332667?pnref=story) and [Twitter](https://twitter.com/GYZhang2/status/966751158768472065).
+ - [ ] Met with David Hillis and talked about phyloreferencing and other aspects of phylogenetic nomenclature during formal meeting and socials.
+ - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize natural history collections. I was contemplating a little bit about applying phyloreferencing to collections. See [Facebook](https://www.facebook.com/GYZhang1/posts/10155999550332667?pnref=story) and [Twitter](https://twitter.com/GYZhang2/status/966751158768472065) threads.
 # Goals
 
 # Feb 19 to Feb 23, 2018
