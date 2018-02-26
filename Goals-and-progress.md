@@ -10,10 +10,10 @@ Page for setting goals and tracking project progress, updated weekly
 
 **Goals/tasks**
 - [ ] Send emails to recruit symposium speakers. List of names [here](https://docs.google.com/spreadsheets/d/1MSm5etXP2fOewhQzABInB-4UOicNou4vOOtifQG27Mg/edit#gid=0).
-- [ ] Distribute Call for Abstracts more broadly, including society FB groups and listservs.
+- [ ] Distribute Call for Abstracts more broadly, including various society FB groups and listservs.
 - [ ] Decide on a topic for presentation at TDWG2018. See last week's log for possibilities.
 - [ ] Write a small report on the meeting with D. Hillis and share it internally. 
-- [ ] 
+- [ ] Prepare a write-up on the issues of integrating data in face of unstable clade content.
 
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
