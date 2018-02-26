@@ -3,24 +3,30 @@ Page for setting goals and tracking project progress, updated weekly
 # Feb 26 to Mar 02, 2018
 ## Guanyang
 **updates**
- - [ ] Met with co-organizers online, finalized draft to call for TDWG abstracts and distributed it via [Evoldir](http://life.mcmaster.ca/~brian/evoldir/Conferences/NewZealand.TDWG2018_Phylogenetics.Aug25-Sep02), Taxacom and Twitter.
+ - [ ] Met with TDWG symposium co-organizers online, finalized draft to call for TDWG abstracts and distributed it via [Evoldir](http://life.mcmaster.ca/~brian/evoldir/Conferences/NewZealand.TDWG2018_Phylogenetics.Aug25-Sep02), Taxacom and Twitter.
  - [ ] Read [Hillis & Wilcox (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) and [Hillis (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306003083?via%3Dihub)
  - [ ] Met with David Hillis and talked about phyloreferencing and other aspects of phylogenetic nomenclature during formal meeting and socials.
  - [ ] Discussed with other researchers about the prospect of using a rank-free taxonomy to organize natural history collections. I was contemplating a little bit about applying phyloreferencing to collections. See [Facebook](https://www.facebook.com/GYZhang1/posts/10155999550332667?pnref=story) and [Twitter](https://twitter.com/GYZhang2/status/966751158768472065) threads.
-**Goals**
+
+**Goals/tasks**
+- [ ] Send emails to recruit symposium speakers. List of names [here](https://docs.google.com/spreadsheets/d/1MSm5etXP2fOewhQzABInB-4UOicNou4vOOtifQG27Mg/edit#gid=0).
+- [ ] Distribute Call for Abstracts more broadly, including society FB groups and listservs.
+- [ ] Decide on a topic for presentation at TDWG2018. See last week's log for possibilities.
+- [ ] Write a small report on the meeting with D. Hillis and share it internally. 
+- [ ] 
 
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
 I spent most of my efforts on digging into the case of Basidiomycota and organizing the TDWG2018 symposium. After some discussions within our project team and with David Hibbet, we may conclude that the same definition may resolve to clades with different compositions on different phylogenies. We assert that the clade definition remains unchanged. What might be the practical implications of this theoretical stance? What questions potential stakeholders (biologists, taxonomists and biodiversity researchers) of our phyloreferencing project might ask when presented with such a viewpoint? More generally, how does phyloreferencing enable better systematics and biodiversity research, while the theoretical underpinning diverges quite significantly from "traditional" thinking? To explore those issues, it will be worthwhile to investigate the following questions. (1) How does changing clade composition affect data integration of organismal traits? (2) How should a clade name be used on different phylogenies? (3) Node and branch-based definitions of the same name may resolve to different clades. What are the philosophical and empirical bases for composing a definition and choosing between the two methods? (4) Can phyloreferencing facilitate comparison of clade compositions? I would welcome any comments on those questions, especially regarding how they may drive the development of actual phyloreferencing use cases.
 
 For this week, I am going to focus primarily on TDWG organizing as well as preparing for a talk abstract(s) for that meeting. 
- - [ ] TDWG2018 organizing - conference call, distribute funding application form and invite speakers.
+ - [x ] TDWG2018 organizing - conference call, distribute funding application form and invite speakers.
  - [ ] TDWG2018 abstract preparation. Some possible presentation topics:
     - [ ] OTT/VTO/GBIF taxonomy matching and phylogeny-driven data integration.
     - [ ] Integrate phylogenetic information into biodiversity databases.
     - [ ] Rank-free taxonomy in biodiversity databases.
     - [ ] Closing the gap between data and knowledge - how do we discover new natural history knowledge in biodiversity data?
- - [ ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*.
+ - [x ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*.
 
 ## Gaurav's goals
  - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
