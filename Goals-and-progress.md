@@ -15,6 +15,19 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Write a small report on the meeting with D. Hillis and share it internally. 
 - [ ] Prepare a write-up on the issues of integrating data in face of unstable clade content.
 
+## Gaurav's goals
+ - [ ] Finish pull request of [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1) ([phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5))
+ - [ ] Fix specimen matching in line with Hilmar's review ([phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17))
+ - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+   - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
+ - [ ] Propagate some changes from the Curation Tool back into the Curation Workflow:
+   - [ ] Remove '@id' from study ([phyloref/curation-tool#2](https://github.com/phyloref/curation-tool/issues/2), [phyloref/curation-workflow#15](https://github.com/phyloref/curation-workflow/issues/15))
+   - [ ] Resolve confusion between scientific name and dwc:scientificName ([phyloref/curation-workflow#16](https://github.com/phyloref/curation-workflow/issues/16))
+   - [ ] Standardize cases of terms in the testcase document ([phyloref/curation-workflow#12](https://github.com/phyloref/curation-workflow/issues/12))
+   - [ ] Rename the term for a JSON file consisting of phylogenies and phyloreference as a "curated study" ([phyloref/curation-workflow#18](https://github.com/phyloref/curation-workflow/issues/18))
+ - [ ] (*next week*) [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
+   - [ ] (*next week*) Write a reasoner than the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)).
+
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
 I spent most of my efforts on digging into the case of Basidiomycota and organizing the TDWG2018 symposium. After some discussions within our project team and with David Hibbet, we may conclude that the same definition may resolve to clades with different compositions on different phylogenies. We assert that the clade definition remains unchanged. What might be the practical implications of this theoretical stance? What questions potential stakeholders (biologists, taxonomists and biodiversity researchers) of our phyloreferencing project might ask when presented with such a viewpoint? More generally, how does phyloreferencing enable better systematics and biodiversity research, while the theoretical underpinning diverges quite significantly from "traditional" thinking? To explore those issues, it will be worthwhile to investigate the following questions. (1) How does changing clade composition affect data integration of organismal traits? (2) How should a clade name be used on different phylogenies? (3) Node and branch-based definitions of the same name may resolve to different clades. What are the philosophical and empirical bases for composing a definition and choosing between the two methods? (4) Can phyloreferencing facilitate comparison of clade compositions? I would welcome any comments on those questions, especially regarding how they may drive the development of actual phyloreferencing use cases.
@@ -29,8 +42,8 @@ For this week, I am going to focus primarily on TDWG organizing as well as prepa
  - [x ] With David Hillis visiting our lab on Friday, I would like to take a close look at *Rana*.
 
 ## Gaurav's goals
- - [ ] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
-   - [ ] Add support for editing specifiers to the Curation Tool
+ - [x] [_Create a working prototype of the Curation Tool_](https://github.com/phyloref/curation-tool/projects/1)
+   - [x] Add support for editing specifiers to the Curation Tool
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
  - [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
