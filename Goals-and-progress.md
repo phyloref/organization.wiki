@@ -17,6 +17,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 ## Gaurav's goals
  - [ ] Finish pull request of [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1) ([phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5))
+   - [ ] Create a separate pull request for [specifier matching](https://github.com/phyloref/curation-tool/issues/6).
  - [ ] Fix specimen matching in line with Hilmar's review ([phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17))
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
