@@ -17,17 +17,17 @@ Page for setting goals and tracking project progress, updated weekly
 
 ## Gaurav's goals
  - [ ] Finish pull request of [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1) ([phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5))
-   - [ ] Create a separate pull request for [specifier matching](https://github.com/phyloref/curation-tool/issues/6).
  - [ ] Fix specimen matching in line with Hilmar's review ([phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17))
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
- - [ ] Propagate some changes from the Curation Tool back into the Curation Workflow:
+ - [ ] (*probably next week*) Create a separate pull request for [specifier matching](https://github.com/phyloref/curation-tool/issues/6) in the Curation Tool.
+ - [ ] (*probably next week*) Propagate some changes from the Curation Tool back into the Curation Workflow:
    - [ ] Remove '@id' from study ([phyloref/curation-tool#2](https://github.com/phyloref/curation-tool/issues/2), [phyloref/curation-workflow#15](https://github.com/phyloref/curation-workflow/issues/15))
    - [ ] Resolve confusion between scientific name and dwc:scientificName ([phyloref/curation-workflow#16](https://github.com/phyloref/curation-workflow/issues/16))
    - [ ] Standardize cases of terms in the testcase document ([phyloref/curation-workflow#12](https://github.com/phyloref/curation-workflow/issues/12))
    - [ ] Rename the term for a JSON file consisting of phylogenies and phyloreference as a "curated study" ([phyloref/curation-workflow#18](https://github.com/phyloref/curation-workflow/issues/18))
  - [ ] (*next week*) [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
-   - [ ] (*next week*) Write a reasoner than the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)).
+   - [ ] Write a reasoner that the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)).
 
 # Feb 19 to Feb 23, 2018
 ## Guanyang's updates and goals
