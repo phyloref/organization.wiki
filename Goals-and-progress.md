@@ -2,6 +2,24 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Feb 26 to Mar 02, 2018
 ## Guanyang
+
+## Gaurav's goals
+ - [ ] [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1)
+   - [ ] Follow up on pull request [phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5)
+   - [ ] Add specifier matching to the Curation Tool [phyloref/curation-tool#6](https://github.com/phyloref/curation-tool/issues/6)
+ - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+   - [ ] Follow up on pull request [phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17)
+   - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
+  - [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
+    - [ ] Write a reasoner that the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3))
+   - [ ] Propagate some changes from the Curation Tool back into the Curation Workflow:
+     - [ ] Remove '@id' from study [phyloref/curation-workflow#15](https://github.com/phyloref/curation-workflow/issues/15)
+     - [ ] Resolve confusion between scientific name and dwc:scientificName [phyloref/curation-workflow#16](https://github.com/phyloref/curation-workflow/issues/16)
+     - [ ] Standardize cases of terms in the testcase document [phyloref/curation-workflow#12](https://github.com/phyloref/curation-workflow/issues/12)
+     - [ ] Rename the term for a JSON file consisting of phylogenies and phyloreference as a "curated study" [phyloref/curation-workflow#18](https://github.com/phyloref/curation-workflow/issues/18)
+
+# Feb 26 to Mar 02, 2018
+## Guanyang
 **Updates**
  - [ ] Met with TDWG symposium co-organizers online, finalized a draft to call for abstracts and distributed it via [Evoldir](http://life.mcmaster.ca/~brian/evoldir/Conferences/NewZealand.TDWG2018_Phylogenetics.Aug25-Sep02), Taxacom and Twitter.
  - [ ] Glimpsed [Hillis & Wilcox (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) and [Hillis (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306003083?via%3Dihub).
@@ -16,8 +34,8 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Prepare a write-up on the issues of integrating data in face of unstable clade content.
 
 ## Gaurav's goals
- - [ ] Finish pull request of [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1) ([phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5))
- - [ ] Fix specimen matching in line with Hilmar's review ([phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17))
+ - [x] Finish pull request of [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1) ([phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5))
+ - [x] Fix specimen matching in line with Hilmar's review ([phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17))
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
  - [ ] (*probably next week*) Create a separate pull request for [specifier matching](https://github.com/phyloref/curation-tool/issues/6) in the Curation Tool.
