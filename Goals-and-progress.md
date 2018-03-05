@@ -10,13 +10,6 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
    - [ ] Follow up on pull request [phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
-  - [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
-    - [ ] Write a reasoner that the Curation Tool can use ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3))
-   - [ ] Propagate some changes from the Curation Tool back into the Curation Workflow:
-     - [ ] Remove '@id' from study [phyloref/curation-workflow#15](https://github.com/phyloref/curation-workflow/issues/15)
-     - [ ] Resolve confusion between scientific name and dwc:scientificName [phyloref/curation-workflow#16](https://github.com/phyloref/curation-workflow/issues/16)
-     - [ ] Standardize cases of terms in the testcase document [phyloref/curation-workflow#12](https://github.com/phyloref/curation-workflow/issues/12)
-     - [ ] Rename the term for a JSON file consisting of phylogenies and phyloreference as a "curated study" [phyloref/curation-workflow#18](https://github.com/phyloref/curation-workflow/issues/18)
 
 # Feb 26 to Mar 02, 2018
 ## Guanyang
