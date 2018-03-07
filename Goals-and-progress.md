@@ -2,8 +2,9 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Feb 26 to Mar 02, 2018
 ## Guanyang's goals
- - [ ] Continue recruiting speakers for TDWG symposium.
- - [ ] Prepare an abstract for TDWG symposium.
+ - [ ] Continue recruiting speakers for the TDWG symposium.
+ - [ ] Finish two TDWG abstracts, one on OTT-VTO mapping for own symposium, and another on data and knowledge for a different symposium (probably as contributed).
+-  [ ] Conference call with Hilmar and Emily (already happened on Mon).
 
 ## Gaurav's goals
  - [ ] [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1)
