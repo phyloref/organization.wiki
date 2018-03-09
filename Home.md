@@ -8,5 +8,7 @@ The home of Project Management and overarching documentation for the Phylorefere
  * Living documents:
    * [[Goals and progress]] - goals for project team members this week
    * [[Casual discussions]] - notes taken at casual meetings between team members
+ * Currently being edited or reviewed:
+   * [[Third Face-to-Face Meeting]] - agenda, notes and outcomes of the third face-to-face project meeting in Gainesville FL from March 20-23, 2018
  * Archived documents:
    * [[Software Development Plan, December 2017]]
