@@ -4,15 +4,15 @@ Page for setting goals and tracking project progress, updated weekly
 ## Guanyang's goals
 
 ## Gaurav's goals
- - [ ] Finish draft(s) of TDWG conference presentation(s)
- - [ ] [_Create a working prototype of the curation tool_](https://github.com/phyloref/curation-tool/projects/1)
-   - [ ] Follow up on review of pull request for basic application [phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5)
-   - [ ] Finish pull request for matching specifiers [phyloref/curation-tool#10](https://github.com/phyloref/curation-tool/pull/10)
- - [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
-   - [ ] Write a reasoner that the Curation Tool can use [phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)
- - [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
-   - [ ] Follow up on review of pull request [phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17)
-   - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
+- [ ] Finish draft(s) of TDWG conference presentation(s)
+- [ ] [_Create a working prototype of the curation tool_](https://github.com/phyloref/curation-tool/projects/1)
+  - [ ] Follow up on review of pull request for basic application [phyloref/curation-tool#5](https://github.com/phyloref/curation-tool/pull/5)
+  - [ ] Finish pull request for matching specifiers [phyloref/curation-tool#10](https://github.com/phyloref/curation-tool/pull/10)
+- [ ] [_Improve Curation Tool to perform reasoning on phyloreferences_](https://github.com/phyloref/curation-tool/projects/2)
+  - [ ] Write a reasoner that the Curation Tool can use [phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)
+- [ ] [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+  - [ ] Follow up on review of pull request [phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17)
+  - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
 
 # March 5 to 9, 2018
 ## Guanyang's goals
@@ -28,6 +28,7 @@ Page for setting goals and tracking project progress, updated weekly
    - [ ] Follow up on pull request [phyloref/curation-workflow#17](https://github.com/phyloref/curation-workflow/pull/17)
    - [ ] Identify and import three other papers into the Curation Workflow using the Curation Tool.
  - [x] Start draft(s) of TDWG conference presentation(s)
+ - [x] Write initial agenda for f2f meeting next week
 
 # Feb 26 to Mar 02, 2018
 ## Guanyang
