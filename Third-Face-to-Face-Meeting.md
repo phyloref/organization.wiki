@@ -11,7 +11,7 @@
    3. Ad-hoc experiments with Open Tree API
        - Demonstration
        - Plans for integrating into the Curation Tool
-   4. Phyloreferencing Specification
+   4. Phyloreferencing Specification and Ontology
        - Current development workflow: report and discussion
        - Plan for release of complete, working draft
    5. Integration with PhyloRegnum
