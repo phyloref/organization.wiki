@@ -30,7 +30,8 @@
 3. Prepare for initial release of the Phyloreferencing specification and Phyloreferencing ontology
    - Workflow plan for editing and finalization process
    - How will we know when we're done?
-4. *Add other items for discussion here or insert where relevant above*
+4. Plan for Advisory Board meeting, April 2018
+5. *Add other items for discussion here or insert where relevant above*
 
 # Schedule
 * Wednesday, March 21
