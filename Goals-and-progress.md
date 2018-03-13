@@ -5,7 +5,7 @@ Page for setting goals and tracking project progress, updated weekly
 Updates:
 - TDWG talk abstract 70% done. Talk will focus on OTT-VTO taxonomy mapping and data integration/synthesis with Phenoscape, GBIF and Traitbank.
 - Contacted ~30 researchers to solicit talks. Received 10 applications and 3 abstract submissions.
-- Discussed with Scott Chamberlain over email about a tool to perform "phylogeny-aware" data queries. He is considering this for a TDWG talk.
+- Discussed with Scott Chamberlain over email about a tool to perform "phylogeny-aware" data queries. He is considering writing an R package to do this and giving a TDWG talk.
 
 Goal/tasks for this week:
 - Finish TDWG abstract.
