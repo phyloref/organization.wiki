@@ -33,6 +33,6 @@
 4. *Add other items for discussion here or insert where relevant above*
 
 # Schedule
-* Tuesday, March 20
 * Wednesday, March 21
 * Thursday, March 22
+* Friday, March 23
