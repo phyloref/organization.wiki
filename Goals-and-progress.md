@@ -1,7 +1,18 @@
 Page for setting goals and tracking project progress, updated weekly
 
 # March 12 to March 16, 2018
-## Guanyang's goals
+## Guanyang's updates and goals
+Updates:
+- TDWG talk abstract 70% done. Talk will focus on OTT-VTO taxonomy mapping and data integration/synthesis with Phenoscape, GBIF and Traitbank.
+- Contacted ~30 researchers to solicit talks. Received 10 applications and 3 abstract submissions.
+- Discussed with Scott Chamberlain over email about creating a tool to perform "phylogeny-aware" data queries.
+
+Goal/tasks for this week:
+- Finish TDWG abstract.
+- Prepare for upcoming f2f meeting: (1) aligning perspectives, (2) phyloreferencing: theoretical and practical considerations, (3) pathway towards developing potential use cases, and (4) tractable research problems.
+- Review submitted TDWG abstracts.
+- Apply clade definitions of [Wilcox & Hillis (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) to [Che et al (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306004891?via%3Dihub), [Wiens et al. (2009)](http://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.2009.00610.x/abstract),
+- Review a PeerJ manuscript on Asillidae phylogeny.
 
 ## Gaurav's goals
 - [ ] Finish draft(s) of TDWG conference presentation(s)
