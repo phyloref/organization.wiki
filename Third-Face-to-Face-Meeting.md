@@ -24,7 +24,7 @@
          - A proof-of-concept application for navigating large-scale data resources
        - Overall development goal for May to September
        - What does this tool look like? What features will it need? How can we best demonstrate phyloreferencing?
-4. Plan for Advisory Board meeting, April 2018.
+4. Plan for Advisory Board meeting, April 23, 2018.
 5. Clarify what phyloreferencing can/cannot do. Theoretical and practical considerations for phyloreferencing.
 6. Wild ideas
    - Use natural language to query a phylogeny. 
