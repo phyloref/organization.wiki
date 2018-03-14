@@ -30,8 +30,10 @@
 3. Prepare for initial release of the Phyloreferencing specification and Phyloreferencing ontology
    - Workflow plan for editing and finalization process
    - How will we know when we're done?
-4. Plan for Advisory Board meeting, April 2018
-5. *Add other items for discussion here or insert where relevant above*
+4. Plan for Advisory Board meeting, April 2018.
+5. Compare and align perspectives within the team. Clarify what phyloreferencing can/cannot do. Theoretical and practical considerations for phyloreferencing.
+6. Wild ideas - Use natural language to query a phylogeny. Phylogeny-aware data query.
+7. *Add other items for discussion here or insert where relevant above*
 
 # Schedule
 * Wednesday, March 21
