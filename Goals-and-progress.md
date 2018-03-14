@@ -9,7 +9,7 @@ Updates:
 
 Goal/tasks for this week:
 - Finish TDWG abstract.
-- Prepare for upcoming f2f meeting: (1) aligning perspectives, (2) phyloreferencing: theoretical and practical considerations, (3) pathway towards developing potential use cases, and (4) tractable research problems.
+- Prepare for upcoming f2f meeting: (1) aligning perspectives, (2) phyloreferencing: theoretical and practical considerations, (3) pathway towards developing potential use cases, and (4) tractable research problems. More specifically, gather a list of research questions as a base from which we will develop use cases. 
 - Review submitted TDWG abstracts.
 - Apply clade definitions of [Wilcox & Hillis (2005)](https://www.sciencedirect.com/science/article/pii/S1055790304003240?via%3Dihub) to [Che et al (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306004891?via%3Dihub) and [Wiens et al. (2009)](http://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.2009.00610.x/abstract), two newer and larger phylogenies.
 - Review a PeerJ manuscript on Asillidae phylogeny.
