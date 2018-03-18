@@ -29,7 +29,9 @@
 6. Wild ideas
    - Use natural language to query a phylogeny. 
    - Phylogeny-aware data query.
-7. *Add other items for discussion here or insert where relevant above*
+7. Minor topics for one-on-one discussions:
+   - (GV + HL) Merging vs squashing in Git records
+8. *Add other items for discussion here or insert where relevant above*
 
 # Schedule
 * Wednesday, March 21
