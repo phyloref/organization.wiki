@@ -32,7 +32,7 @@
    - (GV + HL) Merging vs squashing in Git records
 7. Plan for Advisory Board meeting, April 23, 2018.
 8. Upcoming meetings and travels
-   - TDWG2018. Aug 25-Sep 02, New Zealand. Symposium status: 12 applications & 5 abstracts submitted.
+   - TDWG2018. Aug 25-Sep 02, New Zealand. Symposium status: 12 [applications](https://docs.google.com/forms/d/10aNgVcr81eHXfjISS-d_IUGGu84PaiYpWxkDJz0qQDw/edit#responses) & 5 abstracts submitted.
    - idigbio Berkeley [meeting](https://www.idigbio.org/content/registration-now-open-emerging-innovations-biodiversity-data). Dates: Jun 04-06. Abstract deadline: Apr 30.
 9. *Add other items for discussion here or insert where relevant above*
 
