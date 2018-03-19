@@ -31,7 +31,10 @@
    - Phylogeny-aware data query.
 7. Minor topics for one-on-one discussions:
    - (GV + HL) Merging vs squashing in Git records
-8. *Add other items for discussion here or insert where relevant above*
+8. Upcoming meetings and travels
+   - TDWG2018. Aug 25-Sep 02, New Zealand. Symposium status: 12 applications & 5 abstracts submitted.
+   - idigbio Berkeley [meeting](https://www.idigbio.org/content/registration-now-open-emerging-innovations-biodiversity-data). Dates: Jun 04-06. Abstract deadline: Apr 30.
+9. *Add other items for discussion here or insert where relevant above*
 
 # Schedule
 * Wednesday, March 21
