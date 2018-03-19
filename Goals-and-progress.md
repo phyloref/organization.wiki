@@ -3,6 +3,12 @@ Page for setting goals and tracking project progress, updated weekly
 # March 19 to 23, 2018
 ## Guanyang's updates and goals
 Updates:
+- Finished TDWG talk abstract. Link [here](https://paper.dropbox.com/doc/Linking-phylogenies-occurrences-and-traits-across-multiple-databases-djJZPpIglxkziwkrLBg6B)
+- Discussed with Gaurav about upcoming f2f meeting and designated tasks. 
+- **Rana**
+Goals/tasks
+- Prepare for f2f meeting.
+- F2f meeting.
   
 
 # March 12 to March 16, 2018
