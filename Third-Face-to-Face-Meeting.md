@@ -41,6 +41,7 @@
 5. Wild ideas
    - Use natural language to query a phylogeny. 
    - Phylogeny-aware data query.
+   - A continuously updated display of clade contents, as in [Hibbett *et al*, 2005](http://doi.org/10.1080/10635150590947104)
 6. Minor topics for one-on-one discussions:
    - (GV + HL) Merging vs squashing in Git records
 7. Plan for Advisory Board meeting, April 23, 2018.
