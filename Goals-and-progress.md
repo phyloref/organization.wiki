@@ -5,7 +5,7 @@ Page for setting goals and tracking project progress, updated weekly
 Updates:
 - Finished TDWG talk abstract. Link [here](https://paper.dropbox.com/doc/Linking-phylogenies-occurrences-and-traits-across-multiple-databases-djJZPpIglxkziwkrLBg6B)
 - Discussed with Gaurav about upcoming f2f meeting and designated tasks. 
-- **Rana**
+- *Rana*
 Goals/tasks
 - Prepare for f2f meeting.
 - F2f meeting.
