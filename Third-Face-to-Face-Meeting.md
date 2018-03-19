@@ -24,13 +24,13 @@
          - A proof-of-concept application for navigating large-scale data resources
        - Overall development goal for May to September
        - What does this tool look like? What features will it need? How can we best demonstrate phyloreferencing?
-4. Plan for Advisory Board meeting, April 23, 2018.
-5. Clarify what phyloreferencing can/cannot do. Theoretical and practical considerations for phyloreferencing.
-6. Wild ideas
+4. Clarify what phyloreferencing can/cannot do. Theoretical and practical considerations for phyloreferencing.
+5. Wild ideas
    - Use natural language to query a phylogeny. 
    - Phylogeny-aware data query.
-7. Minor topics for one-on-one discussions:
+6. Minor topics for one-on-one discussions:
    - (GV + HL) Merging vs squashing in Git records
+7. Plan for Advisory Board meeting, April 23, 2018.
 8. Upcoming meetings and travels
    - TDWG2018. Aug 25-Sep 02, New Zealand. Symposium status: 12 applications & 5 abstracts submitted.
    - idigbio Berkeley [meeting](https://www.idigbio.org/content/registration-now-open-emerging-innovations-biodiversity-data). Dates: Jun 04-06. Abstract deadline: Apr 30.
