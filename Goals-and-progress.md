@@ -5,12 +5,12 @@ Page for setting goals and tracking project progress, updated weekly
 Updates:
 - Finished TDWG talk abstract. Link [here](https://paper.dropbox.com/doc/Linking-phylogenies-occurrences-and-traits-across-multiple-databases-djJZPpIglxkziwkrLBg6B)
 - Discussed with Gaurav about upcoming f2f meeting and designated tasks. 
-- *Rana*
+- Manually mapped some of Wilcox & Hillis's *Rana* clade definitions to [Che et al (2007)](https://www.sciencedirect.com/science/article/pii/S1055790306004891?via%3Dihub) and [Wiens et al. (2009)](http://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.2009.00610.x/abstract). Contacted John Wiens and obtained a data file of his phylogeny.
+
 Goals/tasks
 - Prepare for f2f meeting.
 - F2f meeting.
   
-
 # March 12 to March 16, 2018
 ## Guanyang's updates and goals
 Updates:
