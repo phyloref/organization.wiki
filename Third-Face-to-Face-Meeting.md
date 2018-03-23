@@ -72,6 +72,7 @@
   - [ ] Ontology is generated automatically from PHYX files. (THIRD)
 - [ ] Develop user stories and use cases. (AT LEAST 3 PRESENTABLE USER STORIES/USE CASES -> BY APRIL 20)
 - [ ] Prepare for the Advisory Board meeting. (BY APRIL 23)
+- [ ] Write the ontology of phyloreferences paper. (BY SEPTEMBER)
 - [ ] Next F2F meeting in October (+/- 1 month) (FALL)
 
 ## For Gaurav
