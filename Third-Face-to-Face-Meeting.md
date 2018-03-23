@@ -61,3 +61,69 @@
 * Friday, March 23
   * Morning: Review [[project aims and goals]] and discuss future goals
   * Afternoon: Wild ideas
+
+# Emergent tasks
+## High level goals
+- [ ] Next F2F meeting in October (+/- 1 month)
+- [ ] What is the average time taken to create a phyloreference? What are the drivers of that time?
+
+## For Gaurav
+- [ ] Rewrite TDWG abstract TONIGHT, send for review and apply for travel grant.
+- [ ] Phyloref ontology to remain at phyloref/phyloref-ontology, so file issues there.
+- [ ] Move all scratch ontology terms into the issue tracker so we can move them into the Ontology as needed.
+- [ ] Update and review the phyloreferencing specification.
+- [ ] Issues with the Curation Tool:
+    - [ ] Make selected phyloreferences brighter
+    - [ ] Make a button next to the phyloref label so it goes directly to the node in the phylogeny
+    - [ ] Name parsing service for scientific names → name parsing, iPlant TNRS
+    - [ ] Make components of scientific names editable.
+    - [ ] Parse content of the clade definition and try to read it into the specifiers
+    - [ ] Add support for muting specifiers?
+    - [ ] Add support for identifying specimens with scientific names
+    - [ ] Add support for extracting name even when the specifier starts with “Type: “ — indicating that this is the type species?
+    - [ ] Change the background of selected elements instead of changing the foreground
+      - You are reducing contrast when you change the color away from black
+      - Not everybody has as strong and keen eyes as I do — exaggerate the contrast by my standards to help other people see what’s going on!
+    - [ ] Retain the full text of the specifier in the specifier information
+    - [ ] Give the user an immediate understanding of what the machine knows
+    - [ ] The taxonomic unit screen is the place to show the detailed breakdown of what we see from each taxonomic unit
+      - We do have a lot of real-estate to play with: maybe go back to merging the different types into the same thing?
+    - [ ] We need some kind of visual prompt to indicate that the name has been parsed (or that we couldn’t clearly differentiate genus/species etc.)
+    - [ ] We need to add support for specimens that are identified purely from genetic data — bacteria
+    - [ ] Add support for cases what the taxonomic unit is identified by a sequence ID, even when it isn’t the sequence ID (we already cover that with external references to GenBank)
+    - [ ] Note that a specimen HTTP URI 
+    - [ ] Add support for adding the collection code as a separate field (maybe Darwin Core Triplet it a little bit)
+    - [ ] Allow curators to make a note that you couldn’t match the specifier against the original phylogeny?
+    - [ ] Add an option to the reasoner to ignore unmatched specifiers
+      - Otherwise, we need to dig into the paper and pull out all possible information, including species name etc.
+    - [ ] Add an option to the reasoner to OPTIONALLY ignore specifiers
+      - [ ] It’s an unnecessary specifier!
+    - [ ] Add assertions that a reviewer that checked this and found it acceptable.
+      - [ ] Approved-by: … (ORCID)
+      - [ ] Curator notes
+    - [ ] Make it possible to edit the labels
+    - [ ] Color code phyloreferences
+    - [ ] New phyloreference → show me where this is on a tree
+    - [ ] Add a button to say “I’m done!” with the Phyloreference
+      - [ ] If they are subsequently modified, they should go back into “incomplete” until completed.
+      - [ ] It’s clearly not validated.
+        - [ ] Incomplete → Unvalidated → Validated
+    - [ ] Add “Validate/Verify/Test” button to phyloreferences
+    - [ ] Rename the Curation Workflow to an Ontology of Phyloreferences.
+    - [ ] Upload to Github.
+      - [ ] Do it earlier rather than later.
+    - [ ] What do we want to call these files?
+      - Test case
+      - Study
+      - Phyloreference … ?
+        - Not “ontology file” — although it kind of is!
+        - Phyloreference Exchange format (PHYX, pronounced phix)
+        - Gets deposited to Github rather than someone’s personal drive
+    - [ ] JSON-LD representation of phylogeny will allow labels to be included within the phylogeny
+## For Guanyang
+- [ ] Start collecting phylogenies in preparation of curation
+## For Hilmar
+## For Nico
+- [ ] Obtain permission to curate certain phyloreferences
+- [ ] Modify PhyloRegnum to support data depositories (via data DOIs) and to encourage the upload of Newick, NeXML and image files.
+- [ ] 
