@@ -66,6 +66,9 @@
 ## High level goals
 - [ ] Next F2F meeting in October (+/- 1 month)
 - [ ] What is the average time taken to create a phyloreference? What are the drivers of that time?
+- [ ] Create and publish an ontology of phyloreferences in a timely manner.
+- [ ] Prepare for the Advisory Board meeting.
+- [ ] Develop user stories and use cases.
 
 ## For Gaurav
 - [ ] Rewrite TDWG abstract TONIGHT, send for review and apply for travel grant.
@@ -122,8 +125,8 @@
     - [ ] JSON-LD representation of phylogeny will allow labels to be included within the phylogeny
 ## For Guanyang
 - [ ] Start collecting phylogenies in preparation of curation
+- [ ] User stories and use case development
 ## For Hilmar
 ## For Nico
 - [ ] Obtain permission to curate certain phyloreferences
 - [ ] Modify PhyloRegnum to support data depositories (via data DOIs) and to encourage the upload of Newick, NeXML and image files.
-- [ ] 
