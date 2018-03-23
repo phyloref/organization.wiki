@@ -64,11 +64,15 @@
 
 # Emergent tasks
 ## High level goals
-- [ ] Next F2F meeting in October (+/- 1 month)
-- [ ] What is the average time taken to create a phyloreference? What are the drivers of that time?
-- [ ] Create and publish an ontology of phyloreferences in a timely manner.
-- [ ] Prepare for the Advisory Board meeting.
-- [ ] Develop user stories and use cases.
+- [ ] What is the average time taken to create a phyloreference? What are the drivers of that time? (Start with imprecise per-hour basis so we have some idea)
+- [ ] Create and publish an ontology of phyloreferences in a timely manner
+  - [ ] Curation Tool needs to be complete enough for curating (TOP)
+    - [ ] Start curating in earnest (AS SOON AS POSSIBLE)
+  - [ ] Curation Tool needs to reason so that phyloreferences can be tested. (SECOND)
+  - [ ] Ontology is generated automatically from PHYX files. (THIRD)
+- [ ] Develop user stories and use cases. (AT LEAST 3 PRESENTABLE USER STORIES/USE CASES -> BY APRIL 20)
+- [ ] Prepare for the Advisory Board meeting. (BY APRIL 23)
+- [ ] Next F2F meeting in October (+/- 1 month) (FALL)
 
 ## For Gaurav
 - [ ] Rewrite TDWG abstract TONIGHT, send for review and apply for travel grant.
