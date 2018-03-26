@@ -1,5 +1,18 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# March 26 to 30, 2018
+## Gaurav's goals
+- [ ] Apply for travel funding through the FLMNH.
+- [ ] Go through meeting notes for the third f2f meeting, extract all tasks, and add them to Github as issues.
+- [ ] Add a section on the Curation Tool to the third f2f meeting blog post.
+- [ ] Reorganize Github Projects on the basis of the updated software development plan for the next six months. In particular:
+  - Rename the Curation Workflow to Ontology of Phyloreferences, and reorganize [its Github projects](https://github.com/phyloref/curation-workflow/projects).
+  - The focus of development should be Curation Tool 1.0, which is a complete enough Curation Tool to create PHYX files that can be incorporated into the ontology of phyloreferences.
+  - This can be followed by Curation Tool 2.0, which will incorporate user interface feedback from users and create a more polished curation experience.
+  - We can wait a while on Curation Tool 3.0, which will incorporate reasoning directly into the application.
+- [ ] Start moving terms into the formal ontology by filing issues.
+- [ ] (Probably next week) [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
+
 # March 19 to 23, 2018
 ## Guanyang's updates and goals
 Updates (Mar 12-16):
