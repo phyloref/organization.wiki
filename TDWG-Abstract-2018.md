@@ -12,4 +12,4 @@ To this end, the Phyloreferencing project (Cellinese and Lapp 2015) is working o
 In our presentation, we will provide an overview of phyloreferencing and will describe the model and workflow we use to encode clade definitions in OWL, based on concepts and terms taken from the Comparative Data Analysis Ontology (Prosdocimi et al. 2009), Darwin-SW (Baskauf and Webb 2016) and Darwin Core (Wieczorek et al. 2012). We will demonstrate how phyloreferences can be visualized, resolved and tested on the phylogeny that they were originally described on, and how they resolve on one of the largest synthetic phylogenies available, the Open Tree of Life (Hinchliff et al. 2015). We will conclude with a discussion of the problems we faced in referring to taxonomic units in phylogenies, which is one of the key challenges in enabling better integration of phylogenetic information into biodiversity analyses.
 
 ## Corrections to be made
-1. Add link to http://phyloref.org/
+1. Add link to http://phyloref.org/, probably to the end of the second paragraph ("versioned OWL ontology at http://phyloref.org/").
