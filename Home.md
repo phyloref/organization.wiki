@@ -10,5 +10,6 @@ The home of Project Management and overarching documentation for the Phylorefere
    * [[Casual discussions]] - notes taken at casual meetings between team members
  * Currently being edited or reviewed:
    * [[Third Face-to-Face Meeting]] - agenda, notes and outcomes of the third face-to-face project meeting in Gainesville FL from March 20-23, 2018
+   * [[TDWG Abstract 2018]] - our abstract submitted to the [SPNHC+TDWG 2018 Conference](http://spnhc-tdwg2018.nz/)
  * Archived documents:
    * [[Software Development Plan, December 2017]]
