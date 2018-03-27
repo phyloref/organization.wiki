@@ -63,28 +63,30 @@
   * Afternoon: Wild ideas
 
 # Emergent tasks
+(I'm checking off these tasks as I move them into Github projects and issues -- that does *not* mean that they have been completed! -- GGV)
+
 ## High level goals
-- [ ] What is the average time taken to create a phyloreference? What are the drivers of that time? (Start with imprecise per-hour basis so we have some idea)
-- [ ] Create and publish an ontology of phyloreferences in a timely manner
-  - [ ] Curation Tool needs to be complete enough for curating (TOP)
+- [x] What is the average time taken to create a phyloreference? What are the drivers of that time? (Start with imprecise per-hour basis so we have some idea) --> [phyloref/curation-tool/projects/4](https://github.com/phyloref/curation-tool/projects/4)
+- [x] Create and publish an ontology of phyloreferences in a timely manner
+  - [x] Curation Tool needs to be complete enough for curating (TOP) --> [phyloref/curation-tool/projects/1](https://github.com/phyloref/curation-tool/projects/1)
     - [ ] Start curating in earnest (AS SOON AS POSSIBLE)
-  - [ ] Curation Tool needs to reason so that phyloreferences can be tested. (SECOND)
-  - [ ] Ontology is generated automatically from PHYX files. (THIRD)
+  - [x] Curation Tool needs to reason so that phyloreferences can be tested. (SECOND) --> [phyloref/curation-tool/projects/2](https://github.com/phyloref/curation-tool/projects/2)
+  - [x] Ontology is generated automatically from PHYX files. (THIRD) --> [phyloref/curation-workflow/projects/3](https://github.com/phyloref/curation-workflow/projects/3)
 - [ ] Develop user stories and use cases. (AT LEAST 3 PRESENTABLE USER STORIES/USE CASES -> BY APRIL 20)
 - [ ] Prepare for the Advisory Board meeting. (BY APRIL 23)
 - [ ] Write the ontology of phyloreferences paper. (BY SEPTEMBER)
 - [ ] Next F2F meeting in October (+/- 1 month) (FALL)
 
 ## For Gaurav
-- [ ] Rewrite TDWG abstract TONIGHT, send for review and apply for travel grant.
-- [ ] Phyloref ontology to remain at phyloref/phyloref-ontology, so file issues there.
-- [ ] Move all scratch ontology terms into the issue tracker so we can move them into the Ontology as needed.
-- [ ] Update and review the phyloreferencing specification.
+- [x] Rewrite TDWG abstract TONIGHT, send for review and apply for travel grant.
+- [x] Phyloref ontology to remain at phyloref/phyloref-ontology, so file issues there.
+- [x] Move all scratch ontology terms into the issue tracker so we can move them into the Ontology as needed. --> [phyloref/phyloref-ontology/labels/new term](https://github.com/phyloref/phyloref-ontology/labels/new%20term), [phyloref/curation-workflow#20](https://github.com/phyloref/curation-workflow/issues/20)
+- [x] Update and review the phyloreferencing specification.
 - [ ] Issues with the Curation Tool:
-    - [ ] Make selected phyloreferences brighter
-    - [ ] Make a button next to the phyloref label so it goes directly to the node in the phylogeny
-    - [ ] Name parsing service for scientific names → name parsing, iPlant TNRS
-    - [ ] Make components of scientific names editable.
+    - [x] Make selected phyloreferences brighter --> [phyloref/curation-tool#12](https://github.com/phyloref/curation-tool/issues/12)
+    - [x] Make a button next to the phyloref label so it goes directly to the node in the phylogeny --> [phyloref/curation-tool#13](https://github.com/phyloref/curation-tool/issues/13)
+    - [x] Name parsing service for scientific names → name parsing, iPlant TNRS --> [phyloref/curation-tool#14](https://github.com/phyloref/curation-tool/issues/14), [phyloref/curation-tool#15](https://github.com/phyloref/curation-tool/issues/15)
+    - [x] Make components of scientific names editable. --> [phyloref/curation-tool#16](https://github.com/phyloref/curation-tool/issues/16)
     - [ ] Parse content of the clade definition and try to read it into the specifiers
     - [ ] Add support for muting specifiers?
     - [ ] Add support for identifying specimens with scientific names
@@ -117,7 +119,7 @@
       - [ ] It’s clearly not validated.
         - [ ] Incomplete → Unvalidated → Validated
     - [ ] Add “Validate/Verify/Test” button to phyloreferences
-    - [ ] Rename the Curation Workflow to an Ontology of Phyloreferences.
+    - [x] Rename the Curation Workflow to an Ontology of Phyloreferences. --> [phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19)
     - [ ] Upload to Github.
       - [ ] Do it earlier rather than later.
     - [ ] What do we want to call these files?
