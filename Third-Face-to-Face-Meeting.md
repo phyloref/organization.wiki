@@ -82,7 +82,7 @@
 - [x] Phyloref ontology to remain at phyloref/phyloref-ontology, so file issues there.
 - [x] Move all scratch ontology terms into the issue tracker so we can move them into the Ontology as needed. --> [phyloref/phyloref-ontology/labels/new term](https://github.com/phyloref/phyloref-ontology/labels/new%20term), [phyloref/curation-workflow#20](https://github.com/phyloref/curation-workflow/issues/20)
 - [x] Update and review the phyloreferencing specification.
-- [ ] Issues with the Curation Tool:
+- [x] Issues with the Curation Tool:
     - [x] Make selected phyloreferences brighter --> [phyloref/curation-tool#12](https://github.com/phyloref/curation-tool/issues/12)
     - [x] Make a button next to the phyloref label so it goes directly to the node in the phylogeny --> [phyloref/curation-tool#13](https://github.com/phyloref/curation-tool/issues/13)
     - [x] Name parsing service for scientific names → name parsing, iPlant TNRS --> [phyloref/curation-tool#14](https://github.com/phyloref/curation-tool/issues/14), [phyloref/curation-tool#15](https://github.com/phyloref/curation-tool/issues/15)
@@ -91,7 +91,7 @@
     - [x] Add support for muting specifiers? --> [phyloref/curation-tool#19](https://github.com/phyloref/curation-tool/issues/19)
     - [x] Add support for identifying specimens with scientific names --> [phyloref/curation-tool#20](https://github.com/phyloref/curation-tool/issues/20)
     - [x] Add support for extracting name even when the specifier starts with “Type: “ — indicating that this is the type species? --> [phyloref/curation-tool#21](https://github.com/phyloref/curation-tool/issues/21)
-    - [ ] Change the background of selected elements instead of changing the foreground --> [phyloref/curation-tool#12](https://github.com/phyloref/curation-tool/issues/12)
+    - [x] Change the background of selected elements instead of changing the foreground --> [phyloref/curation-tool#12](https://github.com/phyloref/curation-tool/issues/12)
       - You are reducing contrast when you change the color away from black
       - Not everybody has as strong and keen eyes as I do — exaggerate the contrast by my standards to help other people see what’s going on!
     - [x] Retain the full text of the specifier in the specifier information --> [phyloref/curation-tool#17](https://github.com/phyloref/curation-tool/issues/17)
