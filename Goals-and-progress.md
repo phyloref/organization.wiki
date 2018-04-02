@@ -4,7 +4,7 @@ Page for setting goals and tracking project progress, updated weekly
 ## Guanyang's goals
 - [ ] Close blog pull request and publish it.
 - [ ] Write up several use cases and share with team.
-- [ ] Edit TDWG2018 abstracts.
+- [ ] Review TDWG2018 abstracts.
 
 # March 26 to 30, 2018
 ## Gaurav's goals
