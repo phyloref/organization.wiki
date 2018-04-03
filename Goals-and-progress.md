@@ -6,16 +6,22 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Write up several use cases and share with team.
 - [ ] Review TDWG2018 abstracts.
 
+## Gaurav's goals
+- [ ] Start moving terms into the formal ontology by filing issues.
+- [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
+- [ ] Finish developing Curation Tool 0.1, which requires a few extra curator fields, support for renaming nodes on phylogenies, and further testing ([phyloref/curation-workflow/projects/1](https://github.com/phyloref/curation-workflow/projects/1))
+
 # March 26 to 30, 2018
 ## Gaurav's goals
-- [ ] Apply for travel funding through the FLMNH.
-- [ ] Go through meeting notes for the third f2f meeting, extract all tasks, and add them to Github as issues.
-- [ ] Add a section on the Curation Tool to the third f2f meeting blog post.
-- [ ] Reorganize Github Projects on the basis of the updated software development plan for the next six months. In particular:
-  - Rename the Curation Workflow to Ontology of Phyloreferences, and reorganize [its Github projects](https://github.com/phyloref/curation-workflow/projects).
-  - The focus of development should be Curation Tool 1.0, which is a complete enough Curation Tool to create PHYX files that can be incorporated into the ontology of phyloreferences.
-  - This can be followed by Curation Tool 2.0, which will incorporate user interface feedback from users and create a more polished curation experience.
-  - We can wait a while on Curation Tool 3.0, which will incorporate reasoning directly into the application.
+- [x] Apply for travel funding through the FLMNH.
+- [x] Go through meeting notes for the third f2f meeting, extract all tasks, and add them to Github as issues.
+- [x] Add a section on the Curation Tool to the third f2f meeting blog post.
+- [x] Reorganize Github Projects on the basis of the updated software development plan for the next six months. In particular:
+  - Rename the Curation Workflow to Ontology of Phyloreferences ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19)), and reorganize [its Github projects](https://github.com/phyloref/curation-workflow/projects)
+  - The focus of development should be Curation Tool 0.1, which is a complete enough Curation Tool to create PHYX files that can be incorporated into the ontology of phyloreferences.
+  - This will be followed by the Curation Tool 0.2, which will incorporate reasoning directly into the application.
+  - We can take our time with Curation Tool 1.0, which will incorporate user interface feedback from users and create a more polished curation experience.
+- [x] Cleaned up Curation Tool specifier matching pull request and submitted to Hilmar for review ([phyloref/curation-tool#10](https://github.com/phyloref/curation-tool/pull/10))
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] (Probably next week) [_Fully curate five papers into the Curation Workflow, with no outstanding test failures_](https://github.com/phyloref/curation-workflow/projects/1)
 
