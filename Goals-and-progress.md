@@ -4,9 +4,10 @@ Page for setting goals and tracking project progress, updated weekly
 ## Guanyang's goals
 
 ## Gaurav's goals
+- [ ] Continue curating two papers with phyloreferences: [Bryant 1996](https://github.com/phyloref/curation-tool/blob/example_bryant_1996/examples/bryant_1996.json) and [Brochu 2003](https://github.com/phyloref/curation-tool/blob/example_brochu_2003/examples/brochu_2003.json).
+- [ ] Reorganize [multiple small changes made while testing](https://github.com/phyloref/curation-tool/pull/34) into separate pull requests for review.
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
-- [ ] Finish testing Curation Tool 0.1
 
 # Apr 02 to 06, 2018
 ## Guanyang's goals
@@ -17,7 +18,13 @@ Page for setting goals and tracking project progress, updated weekly
 ## Gaurav's goals
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
-- [x] Finish developing Curation Tool 0.1, which requires a few extra curator fields, support for renaming nodes on phylogenies, and further testing ([phyloref/curation-workflow/projects/1](https://github.com/phyloref/curation-workflow/projects/1))
+- [ ] Finish developing Curation Tool 0.1, which requires a few extra curator fields, support for renaming nodes on phylogenies, and further testing ([phyloref/curation-workflow/projects/1](https://github.com/phyloref/curation-workflow/projects/1))
+  - [x] Worked on pull request for [Curation Tool specifier matching](https://github.com/phyloref/curation-tool/pull/10), which has now been merged.
+  - [x] Create a pull request for [renaming nodes on a phylogeny](https://github.com/phyloref/curation-tool/pull/33) and submitted it for review.
+  - [ ] Started work on curating two papers with phyloreferences: [Bryant 1996](https://github.com/phyloref/curation-tool/blob/example_bryant_1996/examples/bryant_1996.json) and [Brochu 2003](https://github.com/phyloref/curation-tool/blob/example_brochu_2003/examples/brochu_2003.json).
+  - [ ] This lead to [multiple small changes](https://github.com/phyloref/curation-tool/pull/34), which I plan to cherry-pick out of its branch into separate pull requests once Curation Tool v0.1 is usable for curation.
+- [x] Did some research into [Javascript code style](https://github.com/phyloref/curation-tool/issues/36) and what a [test suite for the Curation Tool](https://github.com/phyloref/curation-tool/issues/4) might look like.
+  - [ ] Started [work on renaming all Javascript variables](https://github.com/phyloref/curation-tool/tree/from_snake_to_camelCase) from snake_case to camelCase.
 
 # March 26 to 30, 2018
 ## Gaurav's goals
