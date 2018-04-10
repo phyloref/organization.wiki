@@ -1,5 +1,13 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Apr 09 to 13, 2018
+## Guanyang's goals
+
+## Gaurav's goals
+- [ ] Start moving terms into the formal ontology by filing issues.
+- [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
+- [ ] Finish testing Curation Tool 0.1
+
 # Apr 02 to 06, 2018
 ## Guanyang's goals
 - [ ] Close blog pull request and publish it.
@@ -9,7 +17,7 @@ Page for setting goals and tracking project progress, updated weekly
 ## Gaurav's goals
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
-- [ ] Finish developing Curation Tool 0.1, which requires a few extra curator fields, support for renaming nodes on phylogenies, and further testing ([phyloref/curation-workflow/projects/1](https://github.com/phyloref/curation-workflow/projects/1))
+- [x] Finish developing Curation Tool 0.1, which requires a few extra curator fields, support for renaming nodes on phylogenies, and further testing ([phyloref/curation-workflow/projects/1](https://github.com/phyloref/curation-workflow/projects/1))
 
 # March 26 to 30, 2018
 ## Gaurav's goals
