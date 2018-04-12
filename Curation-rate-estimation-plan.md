@@ -1,0 +1,30 @@
+This plan documents the methodologies we have used to quantify the rate at which we can curate phyloreferences in order to estimate how long it would take to curate a certain number of phyloreferences.
+
+# Current methodology
+## Prerequisites
+* Choose a set of papers from the list of papers to curate at the bottom of this page.
+  * Initially, it is fine for the curator to curate papers that have already been curated, since these are the only ones we know *can* be curated. However, they must **not** curate a paper they are familiar with themselves, as that would provide an underestimate for the time taken to understand and curate a paper.
+
+## Procedure before curation
+* Before starting to time themselves, the curator should confirm that:
+  * The paper contains at least one clade definition.
+  * The paper contains at least one phylogeny containing all the specifiers for at least one clade definition.
+
+## Procedure during curation
+1. Enter the metadata for the study, including title, citation and DOI.
+    * The curator **should not** be documenting bugs while timing themselves. If possible, another person can watch the curator and write down suggested improvements.
+2. Curate the phyloreferences in any order using the Curation Tool.
+    * The verbatim clade definition and every verbatim specifier should be entered for all phyloreferences. If possible, scientific names or specimen identifiers should also be added.
+3. Curate the phylogenies in any order using the Curation Tool.
+    * All phylogenies should be titled using a descriptive title (e.g. "Fig 3 from the paper", "Downloaded from TreeBase Study S2914", etc) and should contain a Newick string that as closely matches the phylogeny in the paper as possible.
+    * The curator should identify the expected nodes for each phyloreference to resolve to based on where the authors expected their clade definition to resolve on their phylogeny.
+5. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may needed to be added to the phylogeny to ensure that they match.
+
+## Procedure after curation
+* The curator should document the paper curated, time taken, number of phyloreferences completely curated, number of phyloreferences curated incompletely (because no phylogeny had all the specifiers), and any issues which might have slowed down curation.
+* The time taken **must** be accurate to within 10 minutes, and ideally should be accurate to the minute.
+
+# List of papers to curate
+## Papers already curated
+## Papers that could not be curated
+## Papers to be curated
