@@ -47,7 +47,7 @@ This plan documents the methodologies we have used to quantify the rate at which
   * Tello *et al* (2009) [*Phylogeny and phylogenetic classification of the tyrant flycatchers, cotingas, manakins, and their allies (Aves: Tyrannides)*](https://doi.org/10.1111/j.1096-0031.2009.00254.x)
 
 ## Papers to be curated
-* Tank and Donoghue (2010) [*Phylogeny and Phylogenetic Nomenclature of the Campanulidae Based on an Expanded Sample of Genes and Taxa*](https://doi.org/10.1600/036364410791638306)
+* Tank and Donoghue (2010) [*Phylogeny and Phylogenetic Nomenclature of the Campanulidae Based on an Expanded Sample of Genes and Taxa*](http://www.bioone.org/doi/full/10.1600/036364410791638306)
 * Brochu (2003) [*Phylogenetic approaches toward Crocodylian history*](https://doi.org/10.1146/annurev.earth.31.100901.141308)
 * Wojciechowski (2013) [*Towards a new classification of Leguminosae: Naming clades using non-Linnaean phylogenetic nomenclature*](https://doi.org/10.1016/j.sajb.2013.06.017)
   * Tree available on TreeBASE at [Study 1509](https://treebase.org/treebase-web/search/study/summary.html?id=1509)
