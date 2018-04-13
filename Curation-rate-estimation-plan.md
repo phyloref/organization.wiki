@@ -52,7 +52,13 @@ This plan documents the methodologies we have used to quantify the rate at which
 * Wojciechowski (2013) [*Towards a new classification of Leguminosae: Naming clades using non-Linnaean phylogenetic nomenclature*](https://doi.org/10.1016/j.sajb.2013.06.017)
   * Tree available on TreeBASE at [Study 1509](https://treebase.org/treebase-web/search/study/summary.html?id=1509)
   * Contains an apomorphy-based definition along with node-based and branch-modified definitions.
+* Wojciechowski *et al* (2004) [*A phylogeny of legumes (Leguminosae) based on analysis of the plastid matK gene resolves many well‐supported subclades within the family*](https://doi.org/10.3732/ajb.91.11.1846)
+  * Doesn't have formal definitions, but describes the clades using MRCA-based definitions before discusses them
 * Poe *et al* (2017) [*A Phylogenetic, Biogeographic, and Taxonomic study of all Extant Species of Anolis (Squamata; Iguanidae)*](https://doi.org/10.1093/sysbio/syx029)
 * Olmstead *et al* (2001) [*Disintegration of the Scrophulariaceae*](https://doi.org/10.2307/2657024)
 * Kuntner (2006) [*Phylogenetic systematics of the Gondwanan nephilid spider lineage Clitaetrinae (Araneae, Nephilidae)*](https://doi.org/10.1111/j.1463-6409.2006.00220.x)
 * Baron *et al* (2017) [*A new hypothesis of dinosaur relationships and early dinosaur evolution*](https://doi.org/10.1038/nature21700)
+* Cantino *et al* (1997) [*A Comparison of Phylogenetic Nomenclature with the Current System: A Botanical Case Study*](https://academic.oup.com/sysbio/article/46/2/313/1712852)
+* Cantino *et al* (2007) [*Towards a phylogenetic nomenclature of Tracheophyta*](http://www.ingentaconnect.com/content/iapt/tax/2007/00000056/00000003/art00020)
+* Joyce *et al* (2004) [*Developing a Protocol for the Conversion of Rank-Based Taxon Names to Phylogenetically Defined Clade Names, As Exemplified by Turtles*](https://doi.org/10.1666/0022-3360(2004)078<0989:DAPFTC>2.0.CO;2)
+* Carter *et al* (2015) [*The Paracladistic Approach to Phylogenetic Taxonomy*](https://doi.org/10.17161/PC.1808.17551)
