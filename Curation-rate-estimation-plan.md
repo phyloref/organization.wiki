@@ -36,4 +36,9 @@ This plan documents the methodologies we have used to quantify the rate at which
 * Fisher *et al* (2007) [*Phylogeny of the Calymperaceae with a rank-free systematic treatment*](https://doi.org/10.1639/0007-2745%282007%29110%5B46%3APOTCWA%5D2.0.CO%3B2), curated [as an example in the Curation Tool](https://github.com/phyloref/curation-tool/blob/master/examples/fisher_et_al_2007.json)
 * Hillis and Wilcox (2005) [*Phylogeny of the New World true frogs (Rana)*](https://doi.org/10.1016/j.ympev.2004.10.007), curated [as an example in the Curation Tool](https://github.com/phyloref/curation-tool/blob/master/examples/hillis_and_wilcox_2005.json).
 ## Papers that could not be curated
+
 ## Papers to be curated
+* Brochu (2003) [*Phylogenetic approaches toward Crocodylian history*](https://doi.org/10.1146/annurev.earth.31.100901.141308)
+* Wojciechowski (2013) [*Towards a new classification of Leguminosae: Naming clades using non-Linnaean phylogenetic nomenclature*](https://doi.org/10.1016/j.sajb.2013.06.017)
+  * Tree available on TreeBASE at [Study 1509](https://treebase.org/treebase-web/search/study/summary.html?id=1509)
+  * Contains an apomorphy-based definition along with node-based and branch-modified definitions.
