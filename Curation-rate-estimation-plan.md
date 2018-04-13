@@ -3,7 +3,7 @@ This plan documents the methodologies we have used to quantify the rate at which
 # Current methodology
 ## Prerequisites
 * Choose a set of papers from the list of papers to curate at the bottom of this page.
-  * Initially, it is fine for the curator to curate papers that have already been curated, since these are the only ones we know *can* be curated. However, they must **not** curate a paper they are familiar with themselves, as that would provide an underestimate for the time taken to understand and curate a paper.
+  * Initially, it is fine for the curator to curate papers that have already been curated, since these are the only ones we know *can* be curated. However, they must **not** curate a paper they are familiar with themselves or that they have curated before, as that would provide an underestimate for the time taken to understand and curate a paper.
 
 ## Procedure before curation
 * Before starting to time themselves, the curator should confirm that:
@@ -12,20 +12,28 @@ This plan documents the methodologies we have used to quantify the rate at which
 
 ## Procedure during curation
 1. Enter the metadata for the study, including title, citation and DOI.
-    * The curator **should not** be documenting bugs while timing themselves. If possible, another person can watch the curator and write down suggested improvements.
+    * The curator **should not** be documenting bugs while timing themselves. Another person could watch the curator and write down suggested user interface improvements.
 2. Curate the phyloreferences in any order using the Curation Tool.
     * The verbatim clade definition and every verbatim specifier should be entered for all phyloreferences. If possible, scientific names or specimen identifiers should also be added.
 3. Curate the phylogenies in any order using the Curation Tool.
-    * If the reference phylogeny is available in digital format (e.g.g, a newick or nexus file), proceed to upload the phylogeny. If the phylogeny is not available digitally, first write to author of the paper that publishes the phylogeny. If no response is given, then proceed to manually transcribe the phylogeny to a digital format.
+    * If the reference phylogeny is available in digital format (e.g., a Newick or Nexus file), proceed to upload the phylogeny. If the phylogeny is not available digitally, first write to author of the paper that publishes the phylogeny. If no response is given, then proceed to manually transcribe the phylogeny to a digital format.
     * All phylogenies should be titled using a descriptive title (e.g. "Fig 3 from the paper", "Downloaded from TreeBase Study S2914", etc) and should contain a Newick string that as closely matches the phylogeny in the paper as possible.
-    * The curator should identify the expected nodes for each phyloreference to resolve to based on where the authors expected their clade definition to resolve on their phylogeny.
-5. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may be needed to be added to the phylogeny to ensure that they match.
+    * Only the phylogeny that shows where clade definitions are expected to resolve needs to be curated. Other phylogenies may be included if the curator believes that they will help test phyloreference resolution.
+    * The curator should identify the expected nodes for each phyloreference to resolve to based on where the authors expected their clade definition to resolve on their phylogeny. Any differences should be noted in the curation notes field.
+5. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may need to be added to the phylogeny to ensure that they match.
 
 ## Procedure after curation
-* The curator should document the paper curated, time taken, number of phyloreferences completely curated, number of phyloreferences curated incompletely (because no phylogeny had all the specifiers), and any issues which might have slowed down curation.
+* The curator should document:
+  * the paper curated, 
+  * time taken (both including and excluding time taken to obtain digital copies of the phylogenies), 
+  * number of phyloreferences completely curated, 
+  * number of phyloreferences incompletely curated, such as where a specifier is not shown on any phylogeny in the paper, and
+  * any issues which might have slowed down curation.
 * The time taken **must** be accurate to within 10 minutes, and ideally should be accurate to the minute.
 
 # List of papers to curate
 ## Papers already curated
+* Fisher *et al* (2007) [*Phylogeny of the Calymperaceae with a rank-free systematic treatment*](https://doi.org/10.1639/0007-2745%282007%29110%5B46%3APOTCWA%5D2.0.CO%3B2), curated [as an example in the Curation Tool](https://github.com/phyloref/curation-tool/blob/master/examples/fisher_et_al_2007.json)
+* Hillis and Wilcox (2005) [*Phylogeny of the New World true frogs (Rana)*](https://doi.org/10.1016/j.ympev.2004.10.007), curated [as an example in the Curation Tool](https://github.com/phyloref/curation-tool/blob/master/examples/hillis_and_wilcox_2005.json).
 ## Papers that could not be curated
 ## Papers to be curated
