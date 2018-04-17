@@ -20,7 +20,9 @@ This plan documents the methodologies we have used to quantify the rate at which
     * All phylogenies should be titled using a descriptive title (e.g. "Fig 3 from the paper", "Downloaded from TreeBase Study S2914", etc) and should contain a Newick string that as closely matches the phylogeny in the paper as possible.
     * Only the phylogeny that shows where clade definitions are expected to resolve needs to be curated. Other phylogenies may be included if the curator believes that they will help test phyloreference resolution.
     * The curator should identify the expected nodes for each phyloreference to resolve to based on where the authors expected their clade definition to resolve on their phylogeny. Any differences should be noted in the curation notes field.
-5. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may need to be added to the phylogeny to ensure that they match.
+4. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may need to be added to the phylogeny to ensure that they match.
+    * The curator should also ensure that the expected node for each phyloreference is set.
+    * When a specifier does not match, the curator *must* click on the asterisk beside the specifier and set a reason for why this specifier does not match. Usually this will be because it is not present in any phylogeny, but any other reason can be provided her.
 
 ## Procedure after curation
 * The curator should document:
