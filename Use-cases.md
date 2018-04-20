@@ -31,7 +31,7 @@
 - Post-conditions:
     - We don't assert that these phyloreferences have resolved *correctly*, only that they either resolved or didn't.
 
-## Determining relationships between phyloreferences on the original phylogeny
+## Determining relationships among phyloreferences on the original phylogeny
 - Prerequisites:
     - Phyloreferences
     - The phylogeny upon which the phyloreferences were defined
