@@ -1,11 +1,29 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Apr 23 to 27, 2018
+## Guanyang's goals
+
+## Gaurav's goals
+- [ ] Follow up on code reviews on [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1), which include:
+  - [ ] [Improved user interface](https://github.com/phyloref/curation-tool/pull/48)
+  - [ ] [Additional curation features](https://github.com/phyloref/curation-tool/pull/34)
+  - [ ] [Added *Brochu 2003* as an example](https://github.com/phyloref/curation-tool/pull/53)
+- [ ] Finish pull requests related to Curation Tool v0.1 and submit for review:
+  - [ ] Reorganize [adding *Brochu 2003* to the Curation Workflow and fixing some bugs](https://github.com/phyloref/curation-workflow/pull/29)
+  - [ ] Fixed [jphyloref phyloreference testing code when using `expected_phyloreference_named`](https://github.com/phyloref/jphyloref/pull/6)
+- [ ] Start moving terms into the formal ontology by filing issues.
+- [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
+- [ ] Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
+
+# Apr 16 to 20, 2018
+
 # Apr 09 to 13, 2018
 ## Guanyang's goals
 
 ## Gaurav's goals
 - [ ] Continue curating two papers with phyloreferences: [Bryant 1996](https://github.com/phyloref/curation-tool/blob/example_bryant_1996/examples/bryant_1996.json) and [Brochu 2003](https://github.com/phyloref/curation-tool/blob/example_brochu_2003/examples/brochu_2003.json).
-- [ ] Reorganize [multiple small changes made while testing](https://github.com/phyloref/curation-tool/pull/34) into separate pull requests for review.
+  - Brochu 2003 has been curated. Bryant 1996 is being held up because we don't support [matching of monomial names](https://github.com/phyloref/curation-tool/issues/44), which is scheduled to be built with Curation Tool v0.1.
+- [x] Reorganize [multiple small changes made while testing](https://github.com/phyloref/curation-tool/pull/34) into separate pull requests for review.
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
 
