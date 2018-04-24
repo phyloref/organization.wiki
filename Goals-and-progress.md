@@ -20,7 +20,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] (Next week) Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
 
 # Apr 16 to 20, 2018
-
+Guanyang was in China.
 # Apr 09 to 13, 2018
 ## Guanyang's goals
 
