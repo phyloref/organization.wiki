@@ -13,7 +13,8 @@ Page for setting goals and tracking project progress, updated weekly
   - [ ] Fixed [jphyloref phyloreference testing code when using `expected_phyloreference_named`](https://github.com/phyloref/jphyloref/pull/6)
 - [ ] Start moving terms into the formal ontology by filing issues.
 - [ ] Rename repository ‘curation-workflow’ to a better name, possibly ‘ontology-of-phyloreferences’ ([phyloref/curation-workflow#19](https://github.com/phyloref/curation-workflow/issues/19))
-- [ ] Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
+- [ ] (After code reviews) [Standardize and refactor Curation Tool code formatting](https://github.com/phyloref/curation-tool/projects/5)
+- [ ] (Next week) Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
 
 # Apr 16 to 20, 2018
 
