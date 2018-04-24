@@ -2,9 +2,9 @@ Page for setting goals and tracking project progress, updated weekly
 
 # Apr 23 to 27, 2018
 ## Guanyang's goals
-- [ ] Write blog for AB meeting
-- [ ] Curate [Brochu 2003](https://www.annualreviews.org/doi/pdf/10.1146/annurev.earth.31.100901.141308) 
-- [ ] Curate another paper with a larger phylogeny
+- [ ] Write blog for AB meeting.
+- [ ] Curate [Brochu 2003](https://www.annualreviews.org/doi/pdf/10.1146/annurev.earth.31.100901.141308). 
+- [ ] Curate another paper with a larger phylogeny.
 - [ ] Discuss use cases with Gaurav. 
 ## Gaurav's goals
 - [ ] Follow up on code reviews on [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1), which include:
