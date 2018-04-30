@@ -10,6 +10,7 @@ Page for setting goals and tracking project progress, updated weekly
 **Goals** 
 * Curate definitions in *Regnum* and document time expenses. 
 * Compile list of use cases developed or proposed in a hackmd document.
+* Finalize TDWG talk schedule.
 
 # Apr 23 to 27, 2018
 ## Guanyang's goals
