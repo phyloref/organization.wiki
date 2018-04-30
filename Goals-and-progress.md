@@ -6,6 +6,7 @@ Page for setting goals and tracking project progress, updated weekly
 * Curated definitions in Brochu (2003) 
 * Presented on [curation experiment](https://gitpitch.com/GZhang2/slides#/) and documented issues concerning node labeling
 * Drafted AB meeting blog and revised it twice. 
+
 **Goals ** 
 * Curate definitions in *Regnum* and document time expenses. 
 * Compile list of use cases developed or proposed in a hackmd document.
