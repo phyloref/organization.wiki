@@ -1,5 +1,18 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# May 07 to May 11, 2018
+## Guanyang's updates and goals
+**Updates**
+* Curated Huisman et al. (2003, which includes:
+   * Transcribing graphical tree to newick format, using a newly invented manual method.
+   * Entering data into curation tool and generating a JSON file. 
+
+**Goals** 
+- [ ] Curate additional definitions/papers
+- [ ] Compile previously proposed use cases
+- [ ] Finalize TDWG talks schedule
+
+**Goals** 
 # Apr 30 to May 04, 2018
 ## Guanyang's updates and goals
 **Updates**
@@ -7,10 +20,9 @@ Page for setting goals and tracking project progress, updated weekly
 * Presented on [curation experiment](https://gitpitch.com/GZhang2/slides#/) and documented issues concerning node labeling
 * Drafted AB meeting blog and revised it twice. 
 
-**Goals** 
-* Curate definitions in *Regnum* and document time expenses. 
-* Compile list of use cases developed or proposed in a hackmd document.
-* Finalize TDWG talk schedule.
+- [ ] Curate definitions in *Regnum* and document time expenses. 
+- [ ] Compile list of use cases developed or proposed in a hackmd document.
+- [ ] Finalize TDWG talk schedule.
 
 ## Gaurav's goals
 - [ ] Follow up on code reviews on [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1), which include:
