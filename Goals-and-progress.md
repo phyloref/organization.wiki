@@ -12,7 +12,6 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Compile previously proposed use cases
 - [ ] Finalize TDWG talks schedule
 
-**Goals** 
 # Apr 30 to May 04, 2018
 ## Guanyang's updates and goals
 **Updates**
