@@ -12,6 +12,14 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Compile previously proposed use cases
 - [ ] Finalize TDWG talks schedule
 
+## Gaurav's goals
+- [ ] Complete [standardizing and refactor Curation Tool code formatting](https://github.com/phyloref/curation-tool/projects/5)
+- [ ] Fix pull request to [fix jphyloref phyloreference testing code when using `expected_phyloreference_named`](https://github.com/phyloref/jphyloref/pull/6) and submit for review
+- [ ] Add a mechanism in the Curation Tool to annotate phyloreferences that are not expected to resolve, likely by implementing [phyloreference states](https://github.com/phyloref/curation-tool/issues/25)
+  - [ ] Update a [Clade Ontology pull request](https://github.com/phyloref/curation-workflow/pull/29) in which some phyloreferences cannot yet be implemented.
+- [ ] Continue moving terms into the formal ontology by filing issues.
+- [ ] (Next week) Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
+
 # Apr 30 to May 04, 2018
 ## Guanyang's updates and goals
 **Updates**
@@ -24,14 +32,14 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Finalize TDWG talk schedule.
 
 ## Gaurav's goals
-- [ ] Follow up on code reviews on [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1), which include:
-  - [ ] [Improved user interface](https://github.com/phyloref/curation-tool/pull/48)
-  - [ ] [Additional curation features](https://github.com/phyloref/curation-tool/pull/34)
-  - [ ] [Added *Brochu 2003* as an example](https://github.com/phyloref/curation-tool/pull/53)
+- [x] Follow up on code reviews on [Curation Tool v0.1](https://github.com/phyloref/curation-tool/projects/1), which include:
+  - [x] [Improved user interface](https://github.com/phyloref/curation-tool/pull/48)
+  - [x] [Additional curation features](https://github.com/phyloref/curation-tool/pull/34)
+  - [x] [Added *Brochu 2003* as an example](https://github.com/phyloref/curation-tool/pull/53)
 - [ ] Fix pull request to [fix jphyloref phyloreference testing code when using `expected_phyloreference_named`](https://github.com/phyloref/jphyloref/pull/6) and submit for review
 - [ ] Add a mechanism in the Curation Tool to annotate phyloreferences that are not expected to resolve, likely by implementing [phyloreference states](https://github.com/phyloref/curation-tool/issues/25)
   - [ ] Update a [Clade Ontology pull request](https://github.com/phyloref/curation-workflow/pull/29) in which some phyloreferences cannot yet be implemented.
-- [ ] Start moving terms into the formal ontology by filing issues.
+- [x] Start moving terms into the formal ontology by filing issues.
 - [ ] [Standardize and refactor Curation Tool code formatting](https://github.com/phyloref/curation-tool/projects/5)
 - [ ] (Next week) Start working on [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
 
