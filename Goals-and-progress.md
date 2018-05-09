@@ -14,6 +14,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 ## Gaurav's goals
 - [ ] Complete [standardizing and refactor Curation Tool code formatting](https://github.com/phyloref/curation-tool/projects/5)
+  - [ ] This includes fixing bugs discovered and reported by Guanyang.
 - [ ] Fix pull request to [fix jphyloref phyloreference testing code when using `expected_phyloreference_named`](https://github.com/phyloref/jphyloref/pull/6) and submit for review
 - [ ] Add a mechanism in the Curation Tool to annotate phyloreferences that are not expected to resolve, likely by implementing [phyloreference states](https://github.com/phyloref/curation-tool/issues/25)
   - [ ] Update a [Clade Ontology pull request](https://github.com/phyloref/curation-workflow/pull/29) in which some phyloreferences cannot yet be implemented.
