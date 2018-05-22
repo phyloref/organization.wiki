@@ -1,12 +1,23 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# May 21 to 25, 2018
+
+## Gaurav's goals
+ - [ ] Work towards finishing [Curation Tool v0.1.1](https://github.com/phyloref/curation-tool/projects/5), including:
+   - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
+   - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool and [fix](https://github.com/phyloref/curation-tool/issues/55) [some](https://github.com/phyloref/curation-tool/issues/11) Curation Tool bugs reported by Guanyang
+   - [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25)
+ - [ ] Continue discussions of specifiers, including [`Specifier` class](https://github.com/phyloref/phyloref-ontology/issues/5), [`has_internal_specifier`](https://github.com/phyloref/phyloref-ontology/issues/7), [`has_external_specifier`](https://github.com/phyloref/phyloref-ontology/issues/8), [`cdao:represents_TU`](https://github.com/phyloref/phyloref-ontology/issues/6)
+
 # May 14 to 18, 2018
 
 ## Gaurav's goals
- - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
+ - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues (
  - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool and [fix](https://github.com/phyloref/curation-tool/issues/55) [some](https://github.com/phyloref/curation-tool/issues/11) Curation Tool bugs reported by Guanyang
  - [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25)
  - [ ] Continue filing issues to move terms into the formal ontology
+ - [x] Finished and merged [ESLint-related cleanup](https://github.com/phyloref/curation-tool/pull/58)
+ - [x] Finished [Curation Tool v0.1](https://github.com/phyloref/curation-tool/pull/61) and submitted for review
 
 # May 07 to May 11, 2018
 ## Guanyang's updates and goals
