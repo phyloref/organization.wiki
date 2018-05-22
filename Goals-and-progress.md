@@ -18,6 +18,7 @@ Page for setting goals and tracking project progress, updated weekly
  - [ ] Continue filing issues to move terms into the formal ontology
  - [x] Finished and merged [ESLint-related cleanup](https://github.com/phyloref/curation-tool/pull/58)
  - [x] Finished [Curation Tool v0.1](https://github.com/phyloref/curation-tool/pull/61) and submitted for review
+ - [x] Continued discussions of specifiers, including [`Specifier` class](https://github.com/phyloref/phyloref-ontology/issues/5), [`has_internal_specifier`](https://github.com/phyloref/phyloref-ontology/issues/7), [`has_external_specifier`](https://github.com/phyloref/phyloref-ontology/issues/8), [`cdao:represents_TU`](https://github.com/phyloref/phyloref-ontology/issues/6)
 
 # May 07 to May 11, 2018
 ## Guanyang's updates and goals
