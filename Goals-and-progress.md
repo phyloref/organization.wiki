@@ -1,4 +1,9 @@
 Page for setting goals and tracking project progress, updated weekly
+# May 29 to June 01, 2018
+## Guanyang's goals
+- [ ] Write a curation protocol/documentation.
+- [ ] Curate two papers.
+- [ ] Compile use cases.
 
 # May 21 to 25, 2018
 
