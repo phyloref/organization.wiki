@@ -5,14 +5,24 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Curate two papers.
 - [ ] Compile use cases.
 
+## Gaurav's goals
+- [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25), thus ensuring that PHYX files can be included directly into the Clade Ontology, and release as [Curation Tool v0.1.1](https://github.com/phyloref/curation-tool/projects/5)
+- [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
+- [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
+- [ ] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
+
 # May 21 to 25, 2018
 
 ## Gaurav's goals
 - [ ] Work towards finishing [Curation Tool v0.1.1](https://github.com/phyloref/curation-tool/projects/5), including:
   - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
-  - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool and [fix](https://github.com/phyloref/curation-tool/issues/55) [some](https://github.com/phyloref/curation-tool/issues/11) Curation Tool bugs reported by Guanyang
+  - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
+  - [x] Fix [curation-tool#55](https://github.com/phyloref/curation-tool/issues/55) reported by Guanyang
+  - [ ] Improve [curation UI](https://github.com/phyloref/curation-tool/issues/11) as suggested by Guanyang
   - [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25)
-- [ ] Continue discussions of specifiers, including [`Specifier` class](https://github.com/phyloref/phyloref-ontology/issues/5), [`has_internal_specifier`](https://github.com/phyloref/phyloref-ontology/issues/7), [`has_external_specifier`](https://github.com/phyloref/phyloref-ontology/issues/8), [`cdao:represents_TU`](https://github.com/phyloref/phyloref-ontology/issues/6)
+- [x] Continue discussions of specifiers, including [`Specifier` class](https://github.com/phyloref/phyloref-ontology/issues/5), [`has_internal_specifier`](https://github.com/phyloref/phyloref-ontology/issues/7), [`has_external_specifier`](https://github.com/phyloref/phyloref-ontology/issues/8), [`cdao:represents_TU`](https://github.com/phyloref/phyloref-ontology/issues/6)
+- [x] Plan and book travel to NZ for TDWG 2018
+- 
 
 # May 14 to 18, 2018
 
