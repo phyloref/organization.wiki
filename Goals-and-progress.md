@@ -19,7 +19,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25), thus ensuring that PHYX files can be included directly into the Clade Ontology, and release as [Curation Tool v0.1.1](https://github.com/phyloref/curation-tool/projects/5)
 - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
 - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
-- [ ] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
+- [x] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
 - [x] Helped write advertisement for next postdoc
 - [x] Cleaned up an [old pull request on `phylo2owl`](https://github.com/phyloref/phylo2owl/pull/24) and resubmitted for review
 
