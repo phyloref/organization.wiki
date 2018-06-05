@@ -1,4 +1,14 @@
 Page for setting goals and tracking project progress, updated weekly
+
+# June 4 to June 8, 2018
+## Guanyang's goals
+
+## Gaurav's goals
+- [ ] Improve the process of indicating [whether the curator expects a phyloreference to resolve correctly](https://github.com/phyloref/curation-tool/issues/25), thus ensuring that PHYX files can be included directly into the Clade Ontology, and release as [Curation Tool v0.1.1](https://github.com/phyloref/curation-tool/projects/5)
+- [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
+- [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
+- [ ] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
+
 # May 29 to June 01, 2018
 ## Guanyang's goals
 - [ ] Write a curation protocol/documentation.
@@ -10,6 +20,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
 - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
 - [ ] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
+- [x] Helped write advertisement for next postdoc
 
 # May 21 to 25, 2018
 
