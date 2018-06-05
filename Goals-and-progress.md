@@ -21,6 +21,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
 - [ ] Continue [moving terms](https://github.com/phyloref/clade-ontology/issues/20) from the Clade Ontology to the Phyloref Ontology by filing issues
 - [x] Helped write advertisement for next postdoc
+- [x] Cleaned up an [old pull request on `phylo2owl`](https://github.com/phyloref/phylo2owl/pull/24) and resubmitted for review
 
 # May 21 to 25, 2018
 
