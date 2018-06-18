@@ -5,7 +5,8 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
 - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
-- [ ] Update [README](https://github.com/phyloref/clade-ontology/issues/30) for Clade Ontology
+- [x] Update [README](https://github.com/phyloref/clade-ontology/issues/30) for Clade Ontology -- pull request at [phyloref/clade-ontology#35](https://github.com/phyloref/clade-ontology/pull/35).
+- [x] Updated JPhyloref so that it can test pre-reasoned ontologies -- included in [phyloref/jphyloref#9](https://github.com/phyloref/jphyloref/pull/9)
 
 # June 4 to June 8, 2018
 ## Guanyang's goals
