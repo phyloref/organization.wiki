@@ -1,12 +1,20 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# June 18 to June 22, 2018
+## Gaurav's goals
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
+- [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
+- [ ] Start work on incorporating reasoning into the Curation Tool
+
 # June 11 to June 15, 2018
 ## Gaurav's goals
 - [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
 - [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
-- [x] Update [README](https://github.com/phyloref/clade-ontology/issues/30) for Clade Ontology -- pull request at [phyloref/clade-ontology#35](https://github.com/phyloref/clade-ontology/pull/35).
+- [x] Update [README](https://github.com/phyloref/clade-ontology/issues/30) for Clade Ontology as [phyloref/clade-ontology#35](https://github.com/phyloref/clade-ontology/pull/35).
 - [x] Updated JPhyloref so that it can test pre-reasoned ontologies -- included in [phyloref/jphyloref#9](https://github.com/phyloref/jphyloref/pull/9)
+- [x] Finished Wojciechowski, 2003 and submitted for review as [phyloref/clade-ontology#32](https://github.com/phyloref/clade-ontology/pull/32)
 
 # June 4 to June 8, 2018
 ## Guanyang's goals
