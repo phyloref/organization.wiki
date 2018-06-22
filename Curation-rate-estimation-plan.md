@@ -24,6 +24,7 @@ This plan documents the methodologies we have used to quantify the rate at which
 4. Once all phylogenies and phyloreferences have been added, the curator should go through all phyloreferences to ensure that all specifiers that were expected to match are matching correctly. Additional taxonomic units may need to be added to the phylogeny to ensure that they match.
     * The curator should also ensure that the expected node for each phyloreference is set.
     * When a specifier does not match, the curator *must* click on the asterisk beside the specifier and set a reason for why this specifier does not match. Usually this will be because it is not present in any phylogeny, but any other reason can be provided here.
+5. Finally, the curator should note that they curated this PHYX file. Until we have a proper way to do this (see [phyloref/curation-tool#26](https://github.com/phyloref/curation-tool/issues/26)), they can leave a note in the curator notes fields for each phyloreference.
 
 ## Procedure after curation
 * The curator should document:
