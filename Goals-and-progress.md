@@ -1,10 +1,16 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# June 25 to June 29, 2018
+## Gaurav's goals
+- [ ] Test and incorporate Rebecca and Guanyang's PHYX submissions into a private folder
+- [ ] Start work on incorporating reasoning into the Curation Tool
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+
 # June 18 to June 22, 2018
 ## Gaurav's goals
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
-- [ ] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues
-- [ ] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool
+- [x] [Refactor some Curation Tool code into classes](https://github.com/phyloref/curation-tool/issues/35) in order to eliminate some complex methods and to squash some final ESLint issues -- filed as [phyloref/curation-tool#63](https://github.com/phyloref/curation-tool/pull/63).
+- [x] Add [a test suite](https://github.com/phyloref/curation-tool/issues/4) to the Curation Tool -- filed as [phyloref/curation-tool#63](https://github.com/phyloref/curation-tool/pull/63).
 - [ ] Start work on incorporating reasoning into the Curation Tool
 
 # June 11 to June 15, 2018
