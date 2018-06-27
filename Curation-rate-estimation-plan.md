@@ -16,7 +16,7 @@ This plan documents the methodologies we have used to quantify the rate at which
 2. Curate the phyloreferences in any order using the Curation Tool.
     * The verbatim clade definition and every verbatim specifier should be entered for all phyloreferences. If possible, scientific names or specimen identifiers should also be added.
     * The verbatim specifier should include *all* the information included in the original description, including authority information, higher taxonomy, whether the definition points to a taxon or the type specimen of the taxon, and any other included information.
-      * For example, when curating "Gnetum gnemon Linnaeus 1767 (Gnetophyta) and Pinus strobus Linnaeus 1753 (Coniferae)", two specifiers should be extract: "Gnetum gnemon Linnaeus 1767 (Gnetophyta)" and "Pinus strobus Linnaeus 1753 (Coniferae)".
+      * For example, when curating "Gnetum gnemon Linnaeus 1767 (Gnetophyta) and Pinus strobus Linnaeus 1753 (Coniferae)", two specifiers should be extracted: "Gnetum gnemon Linnaeus 1767 (Gnetophyta)" and "Pinus strobus Linnaeus 1753 (Coniferae)".
 3. Curate the phylogenies in any order using the Curation Tool.
     * If the reference phylogeny is available in digital format (e.g., a Newick or Nexus file), proceed to upload the phylogeny. If the phylogeny is not available digitally, first write to author of the paper that publishes the phylogeny. If no response is given, then proceed to manually transcribe the phylogeny to a digital format.
     * All phylogenies should be titled using a descriptive title (e.g. "Fig 3 from the paper", "Downloaded from TreeBase Study S2914", etc) and should contain a Newick string that as closely matches the phylogeny in the paper as possible.
