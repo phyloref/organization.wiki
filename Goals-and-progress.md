@@ -12,7 +12,7 @@ Page for setting goals and tracking project progress, updated weekly
 # June 25 to June 29, 2018
 ## Gaurav's goals
 - [ ] Test and incorporate Rebecca and Guanyang's PHYX submissions into a private folder ([phyloref/clade-ontology#38](https://github.com/phyloref/clade-ontology/issues/38))
-- [x] Start work on incorporating reasoning into the Curation Tool ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3))
+- [x] Start work on incorporating reasoning into the Curation Tool ([phyloref/curation-tool#3](https://github.com/phyloref/curation-tool/issues/3)) -- resulted in pull requests [phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/jphyloref#10](https://github.com/phyloref/jphyloref/pull/10), [phyloref/phyloref-ontology#19](https://github.com/phyloref/phyloref-ontology/pull/19)
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 
 # June 18 to June 22, 2018
