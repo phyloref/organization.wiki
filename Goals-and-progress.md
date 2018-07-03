@@ -7,7 +7,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Review Curation Tool JSON-LD export ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73)) and submit for review.
 - [ ] Update JPhyloRef to run an HTTP server, accepting JSON-LD files and producing testing results in JSON.
 - [ ] Modify the Curation Tool to be able to send JSON-LD requests to JPhyloRef and then to update the user interface to report on where phyloreferences resolved and whether they resolved as expected.
-- [ ] Test and incorporate Rebecca and Guanyang's PHYX submissions into a private folder ([phyloref/clade-ontology#38](https://github.com/phyloref/clade-ontology/issues/38))
+- [ ] Test and incorporate Rebecca and Guanyang's PHYX submissions into the Clade Ontology repository using git-crypt ([phyloref/clade-ontology#38](https://github.com/phyloref/clade-ontology/issues/38))
 
 # June 25 to June 29, 2018
 ## Gaurav's goals
