@@ -1,13 +1,25 @@
 Page for setting goals and tracking project progress, updated weekly
 
-# July 2 to July 6, 2018
+# July 9 to July 13, 2018
 ## Gaurav's goals
-- [ ] Follow up on outstanding pull requests: [phyloref/curation-tool#63](https://github.com/phyloref/curation-tool/pull/63), [phyloref/clade-ontology#35](https://github.com/phyloref/clade-ontology/pull/35).
+- [ ] Continue testing of [the git-crypted directory for embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review.
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Review Curation Tool JSON-LD export ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73)) and submit for review.
 - [ ] Update JPhyloRef to run an HTTP server, accepting JSON-LD files and producing testing results in JSON.
 - [ ] Modify the Curation Tool to be able to send JSON-LD requests to JPhyloRef and then to update the user interface to report on where phyloreferences resolved and whether they resolved as expected.
-- [ ] Test and incorporate Rebecca and Guanyang's PHYX submissions into the Clade Ontology repository using git-crypt ([phyloref/clade-ontology#38](https://github.com/phyloref/clade-ontology/issues/38))
+- [ ] Update (pull request to update the directory structure of the Clade Ontology and README files)[https://github.com/phyloref/clade-ontology/pull/35] and resubmit for review.
+- [ ] Address Hilmar's comments on (separating Curation Tool components into )[https://github.com/phyloref/curation-tool/pull/63]
+
+# July 2 to July 6, 2018
+## Gaurav's goals
+- [x] Follow up on outstanding pull requests: [phyloref/curation-tool#63](https://github.com/phyloref/curation-tool/pull/63), [phyloref/clade-ontology#35](https://github.com/phyloref/clade-ontology/pull/35).
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Review Curation Tool JSON-LD export ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73)) and submit for review.
+- [ ] Update JPhyloRef to run an HTTP server, accepting JSON-LD files and producing testing results in JSON.
+- [ ] Modify the Curation Tool to be able to send JSON-LD requests to JPhyloRef and then to update the user interface to report on where phyloreferences resolved and whether they resolved as expected.
+- [x] Test and incorporate Rebecca and Guanyang's PHYX submissions into the Clade Ontology repository using git-crypt ([phyloref/clade-ontology#38](https://github.com/phyloref/clade-ontology/issues/38))
+- [x] Updated [PR for replacing the Phyloref Ontology so it can be reasoned over by JFact 5](https://github.com/phyloref/phyloref-ontology/pull/19) and resubmitted for review.
+- [x] Created a PR for [translating the Phyloref Ontology into OWL Functional Syntax](https://github.com/phyloref/phyloref-ontology/pull/20) and submitted for review.
 
 # June 25 to June 29, 2018
 ## Gaurav's goals
