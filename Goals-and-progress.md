@@ -1,10 +1,21 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# July 23 to July 27, 2018
+## Gaurav's goals
+- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review.
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review.
+- [ ] Change IRIs across all tools to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) and submit pull requests.
+
 # July 16 to July 20, 2018
 ## Gaurav's goals
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review.
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review.
+- [x] Finished and merged PR for JPhyloRef webserver ([phyloref/jphyloref#12](https://github.com/phyloref/jphyloref/pull/12), [phyloref/jphyloref#13](https://github.com/phyloref/jphyloref/pull/13)).
+- [x] Helped Hilmar update Phyloref Ontology IRIs so they are resolvable ([phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)).
+- [x] Summarized information on curated phyloreferences for our meeting.
+- [x] Planned updated user interface for selected clades ([phyloref/curation-tool#12](https://github.com/phyloref/curation-tool/issues/12#issuecomment-406717086)).
 
 # July 9 to July 13, 2018
 ## Gaurav's goals
