@@ -3,7 +3,7 @@ Page for setting goals and tracking project progress, updated weekly
 # July 23 to July 27, 2018
 ## Gaurav's goals
 - [ ] Change IRIs across all tools to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) and submit pull requests.
-- [ ] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review.
+- [ ] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review -- in progress in [phyloref/jphyloref#16](https://github.com/phyloref/jphyloref/pull/16), [phyloref/curation-tool#82](https://github.com/phyloref/curation-tool/pull/82) and [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review.
 
