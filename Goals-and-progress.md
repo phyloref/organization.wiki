@@ -1,9 +1,17 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# July 30 to Aug 3, 2018
+## Gaurav's goals
+- [ ] Work on TDWG presentation.
+- [ ] Change the IRI to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) in [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review -- pretty much ready to go, except for all the failures because of missing specifiers. Would be nice to fix that before submitted this PR.
+
 # July 23 to July 27, 2018
 ## Gaurav's goals
-- [ ] Change IRIs across all tools to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) and submit pull requests -- in progress in [phyloref/jphyloref#16](https://github.com/phyloref/jphyloref/pull/16), [phyloref/curation-tool#82](https://github.com/phyloref/curation-tool/pull/82) and [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
-- [ ] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review -- #73 currently in review!
+- [x] Change IRIs across all tools to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) and submit pull requests -- in progress in [phyloref/jphyloref#16](https://github.com/phyloref/jphyloref/pull/16), [phyloref/curation-tool#82](https://github.com/phyloref/curation-tool/pull/82) and [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
+- [x] Polish and review Curation Tool pull requests ([phyloref/curation-tool#73](https://github.com/phyloref/curation-tool/pull/73), [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77)) and submit for review
+- [x] Started updating the user interface to fix some bugs ([phyloref/curation-tool#86](https://github.com/phyloref/curation-tool/pull/86))
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review -- pretty much ready to go, except for all the failures because of missing specifiers. Would be nice to fix that before submitted this PR.
 
