@@ -1,12 +1,21 @@
 Page for setting goals and tracking project progress, updated weekly
 
-# July 30 to Aug 3, 2018
+# August 6 to 10, 2018
 ## Gaurav's goals
-- [ ] Work on TDWG presentation.
-- [ ] Come up with an OWL restriction representation of a phyloreference that we can show in our TDWG presentation (as per [phyloref/curation-tool#64](https://github.com/phyloref/curation-tool/issues/64))
 - [ ] Change the IRI to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) in [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review -- pretty much ready to go, except for all the failures because of missing specifiers. Would be nice to fix that before submitted this PR.
+
+# July 30 to Aug 3, 2018
+## Gaurav's goals
+- [x] Work on TDWG presentation.
+- [ ] Come up with an OWL restriction representation of a phyloreference that we can show in our TDWG presentation (as per [phyloref/curation-tool#64](https://github.com/phyloref/curation-tool/issues/64)) -- in progress
+- [ ] Change the IRI to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) in [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review -- pretty much ready to go, except for all the failures because of missing specifiers. Would be nice to fix that before submitted this PR.
+- [x] Made improvements to [phyloref/curation-tool#77](https://github.com/phyloref/curation-tool/pull/77) and resubmitted for review.
+- [x] Added support for FaCT++ and submitted for review as [phyloref/jphyloref#20](https://github.com/phyloref/jphyloref/pull/20).
+- [x] Fixed a minor issue in JPhyloRef in [phyloref/jphyloref#19](https://github.com/phyloref/jphyloref/pull/19).
 
 # July 23 to July 27, 2018
 ## Gaurav's goals
