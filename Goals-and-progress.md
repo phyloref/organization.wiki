@@ -1,6 +1,6 @@
 Page for setting goals and tracking project progress, updated weekly
 
-# August 13 to 17,, 2018
+# August 13 to 17, 2018
 ## Gaurav's goals
 - [ ] Polish and present the next draft of the TDWG presentation
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
