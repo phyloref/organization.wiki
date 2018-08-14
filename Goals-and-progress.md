@@ -1,8 +1,17 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# August 13 to 17,, 2018
+## Gaurav's goals
+- [ ] Polish and present the next draft of the TDWG presentation
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
+
 # August 6 to 10, 2018
 ## Gaurav's goals
-- [ ] Change the IRI to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) in [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
+- [x] Completed and presented a first draft of the TDWG presentation
+- [x] Change the IRI to reflect the new Phyloref Ontology (as per [phyloref/phyloref-ontology#21](https://github.com/phyloref/phyloref-ontology/pull/21)) in [phyloref/clade-ontology#41](https://github.com/phyloref/clade-ontology/pull/41).
+- [x] Added the FaCT++ reasoner as an optional reasoner to JPhyloRef ([https://github.com/phyloref/jphyloref/pull/19](phyloref/jphyloref#19))
+- [x] Starting moving the Clade Ontology to the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review -- pretty much ready to go, except for all the failures because of missing specifiers. Would be nice to fix that before submitted this PR.
 
