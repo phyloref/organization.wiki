@@ -2,7 +2,7 @@
 
 Gaurav Vaidya, Guanyang Zhang, Hilmar Lapp, Nico Cellinese
 
-* Submitted to: [SPNHC+TDWG 2018 Conference](http://spnhc-tdwg2018.nz/)
+* Accepted at [SPNHC+TDWG 2018 Conference](http://spnhc-tdwg2018.nz/) ([see submission](https://biss.pensoft.net/article/25776/))
 * Keywords: phylogenetics, clade definitions, ontologies, ontology development, phyloreferences
 
 Taxonomic names are ambiguous as identifiers of biodiversity data, as they refer to a particular concept of a taxon in an expert’s mind (Kennedy et al. 2005). This ambiguity is particularly problematic when attempting to reconcile taxonomic names from disparate sources with clades on a phylogeny. Currently, such reconciliation requires expert interpretation, which is necessarily subjective, difficult to reproduce, and cannot easily be scaled without a large number of available experts. Phylogenetic clade definitions are a well-developed method for unambiguously locating clades on any phylogeny (Queiroz and Gauthier 1990, Queiroz and Gauthier 1994). Software tools exist that can resolve clade definitions expressed in the Mathematical Markup Language (e.g. Names on Nodes in Keesey 2007) or as lists of GenBank accession numbers (e.g. mor in Hibbett et al. 2005), but these are application-specific representations that do not provide formal definitions for every component of a clade definition. Being able to create such computer-interpretable definitions would allow computers to store, compare, distribute and resolve semantically-rich clade definitions.
