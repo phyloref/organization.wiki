@@ -10,6 +10,9 @@ Page for setting goals and tracking project progress, updated weekly
 # August 13 to 17, 2018
 ## Gaurav's goals
 - [x] Polish and present the next draft of the TDWG presentation
+- [x] Improved the Curation Tool interface for TDWG presentation
+- [x] Looked through some ontologies and thought through proposed changes to the Phyloref Ontology.
+- [x] Fixed some bugs in JPhyloRef ([phyloref/jphyloref#22](https://github.com/phyloref/jphyloref/pull/22), [phyloref/jphyloref#23](https://github.com/phyloref/jphyloref/pull/23)) and submitted a PR for review ([phyloref/jphyloref#17](https://github.com/phyloref/jphyloref/pull/17)).
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
 
