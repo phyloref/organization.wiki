@@ -1,8 +1,15 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# August 20 to 24, 2018
+## Gaurav's goals
+- [ ] Continue working on TDWG presentation and send out a draft of the Powerpoint before Thursday.
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
+- [ ] Get to New Zealand in one piece.
+
 # August 13 to 17, 2018
 ## Gaurav's goals
-- [ ] Polish and present the next draft of the TDWG presentation
+- [x] Polish and present the next draft of the TDWG presentation
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
 
