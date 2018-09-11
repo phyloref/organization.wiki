@@ -1,11 +1,20 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# September 10 to 14, 2018
+## Gaurav's goals
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Figure out why we need a [workaround for datatype/annotation terms](https://github.com/phyloref/jphyloref/pull/24)
+- [ ] Finalize [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
+- [ ] Test and document [curated phyloreferences](https://github.com/phyloref/clade-ontology/projects/4)
+- [ ] See if there's any value in [curating phyloreferences by hand](https://github.com/phyloref/clade-ontology/projects/1)
+- [ ] Start working on [curator-focused improvements](https://github.com/phyloref/curation-tool/projects/5) for the Curation Tool
+
 # August 20 to 24, 2018
 ## Gaurav's goals
-- [ ] Continue working on TDWG presentation and send out a draft of the Powerpoint before Thursday.
+- [x] Continue working on TDWG presentation and send out a draft of the Powerpoint before Thursday.
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
-- [ ] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
-- [ ] Get to New Zealand in one piece.
+- [x] Organize [embargoed phyloreferences](https://github.com/phyloref/clade-ontology/pull/40) and submit for review. Will require the faster speed from converting the Clade Ontology to use the FaCT++ reasoner for improved speed ([phyloref/clade-ontology#43](https://github.com/phyloref/clade-ontology/pull/43))
+- [x] Get to New Zealand in one piece.
 
 # August 13 to 17, 2018
 ## Gaurav's goals
