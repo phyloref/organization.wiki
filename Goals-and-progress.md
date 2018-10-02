@@ -1,7 +1,19 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# October 8 to 12, 2018
+## Gaurav's goals
+- [ ] Figure out why we need a [workaround for datatype/annotation terms](https://github.com/phyloref/jphyloref/pull/24)
+- [ ] See if there's any value in [curating phyloreferences by hand](https://github.com/phyloref/clade-ontology/projects/1)
+- [ ] Start working on [curator-focused improvements](https://github.com/phyloref/curation-tool/projects/5) for the Curation Tool
+
 # October 1 to 5, 2018
 ## Gaurav's goals
+- [ ] Complete immigration paperwork to allow me to work for another two years
+- [ ] Complete SPNHC/TDWG meeting blog post outline
+- [ ] Complete pull requests for visual improvements made to the Curation Tool in New Zealand
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
+- [ ] Finalize [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
+- [ ] Test and document [curated phyloreferences](https://github.com/phyloref/clade-ontology/projects/4)
 
 # September 10 to 14, 2018
 ## Gaurav's goals
