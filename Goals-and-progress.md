@@ -10,6 +10,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 - [ ] Finalize [reasoning in the Curation Tool](https://github.com/phyloref/curation-tool/projects/2)
 - [ ] Test and document [curated phyloreferences](https://github.com/phyloref/clade-ontology/projects/4): 
+- [ ] Improve new term requests to the [Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+term%22)
 
 # October 1 to 5, 2018
 ## Gaurav's goals
