@@ -1,5 +1,10 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# October 22 to 26, 2018
+- [ ] Complete immigration paperwork to allow me to work for another two years
+- [ ] Triage remaining bugs on the Curation Tool to determine what we should fix now and what can be postponed until needed
+- [ ] Switch over to the JPhyloRef/Clade Ontology to build out the test suites, produce lists of passing and failing phyloreferences and start producing the Clade Ontology as an OWL ontology
+
 # October 15 to 19, 2018
 - [ ] Complete immigration paperwork to allow me to work for another two years
 - [ ] Figure out why we need a [workaround for datatype/annotation terms](https://github.com/phyloref/jphyloref/pull/24)
