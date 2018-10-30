@@ -1,10 +1,17 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# October 29 to November 2, 2018
+- [ ] Finish cleaning up JPhyloRef: [PR #24](https://github.com/phyloref/jphyloref/pull/24), [PR #30](https://github.com/phyloref/jphyloref/pull/30), [PR #32](https://github.com/phyloref/jphyloref/pull/32)
+- [ ] Continue working on JPhyloRef and Clade Ontology with a goal of producing lists of passing and failing phyloreferences and producing the Clade Ontology as an OWL ontology
+- [ ] Get PDFs for our sticker and T-shirt design from Kim Schoonover (who designed our logo)
+- [ ] Submit PRs for review once previous PRs have been reviewed: [PR #109](https://github.com/phyloref/curation-tool/pull/109)
+
 # October 22 to 26, 2018
-- [ ] Complete immigration paperwork to allow me to work for another two years
+- [x] Complete immigration paperwork to allow me to work for another two years
 - [ ] Work on the Clade Ontology: improve JPhyloRef and the test suites, produce lists of passing and failing phyloreferences and start producing the Clade Ontology as an OWL ontology
 - [ ] Get PDFs for our T-shirt design from Kim Schoonover (who designed our logo)
-- [ ] Continue working on Curation Tool issues
+- [x] Polished several Curation Tool pull requests: [PR #105](https://github.com/phyloref/curation-tool/pull/105), [PR #107](https://github.com/phyloref/curation-tool/pull/107), [PR #108](https://github.com/phyloref/curation-tool/pull/108), [PR #110](https://github.com/phyloref/curation-tool/pull/110), [PR #111](https://github.com/phyloref/curation-tool/pull/111)
+- [x] Started cleaning up JPhyloRef: [PR #26](https://github.com/phyloref/jphyloref/pull/26), [PR #29](https://github.com/phyloref/jphyloref/pull/29), [PR #33](https://github.com/phyloref/jphyloref/pull/33),
 
 # October 15 to 19, 2018
 - [ ] Complete immigration paperwork to allow me to work for another two years
