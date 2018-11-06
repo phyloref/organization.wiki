@@ -1,6 +1,17 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# November 5 to 9, 2018
+- [ ] Continue working on JPhyloRef and Clade Ontology with a goal of producing lists of passing and failing phyloreferences and producing the Clade Ontology as an OWL ontology
+  - [ ] Decide whether to retain the Python library or to replace it with the Javascript library for converting PHYX to JSON-LD.
+  - [ ] Extend JPhyloRef to support running tests directly in JSON-LD rather than RDF/XML.
+  - [ ] Extend JPhyloRef/Python library/Javascript library to support validating and categorizing phyloreferences.
+  - [ ] Start writing scripts to combine JSON-LD files into a single ontology.
+- [ ] Polish JPhyloRef PRs and submit for review: [phyloref/jphyloref#30](https://github.com/phyloref/jphyloref/pull/30), [phyloref/jphyloref#24](https://github.com/phyloref/jphyloref/pull/24)
+- [ ] Get PDFs for our sticker and T-shirt design from Kim Schoonover (who designed our logo)
+- [ ] Make requested fixes to [phyloref/curation-tool#109](https://github.com/phyloref/curation-tool/pull/109)
+
 # October 29 to November 2, 2018
+- [x] Made a list of information in Regnum that should be included in the Clade Ontology: [phyloref/clade-ontology#46](https://github.com/phyloref/clade-ontology/issues/46)
 - [ ] Finish cleaning up JPhyloRef: [PR #24](https://github.com/phyloref/jphyloref/pull/24), [PR #30](https://github.com/phyloref/jphyloref/pull/30), [PR #32](https://github.com/phyloref/jphyloref/pull/32)
 - [ ] Continue working on JPhyloRef and Clade Ontology with a goal of producing lists of passing and failing phyloreferences and producing the Clade Ontology as an OWL ontology
 - [ ] Get PDFs for our sticker and T-shirt design from Kim Schoonover (who designed our logo)
