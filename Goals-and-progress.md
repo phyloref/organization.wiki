@@ -17,7 +17,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 # October 29 to November 2, 2018
 - [x] Made a list of information in Regnum that should be included in the Clade Ontology: [phyloref/clade-ontology#46](https://github.com/phyloref/clade-ontology/issues/46)
-- [ ] Finish cleaning up JPhyloRef: [PR #24](https://github.com/phyloref/jphyloref/pull/24), [PR #30](https://github.com/phyloref/jphyloref/pull/30), [PR #32](https://github.com/phyloref/jphyloref/pull/32)
+- [x] Finish cleaning up JPhyloRef: [PR #24](https://github.com/phyloref/jphyloref/pull/24), [PR #30](https://github.com/phyloref/jphyloref/pull/30), [PR #32](https://github.com/phyloref/jphyloref/pull/32)
 - [ ] Continue working on JPhyloRef and Clade Ontology with a goal of producing lists of passing and failing phyloreferences and producing the Clade Ontology as an OWL ontology
 - [ ] Get PDFs for our sticker and T-shirt design from Kim Schoonover (who designed our logo)
 - [ ] Submit PRs for review once previous PRs have been reviewed: [PR #109](https://github.com/phyloref/curation-tool/pull/109)
