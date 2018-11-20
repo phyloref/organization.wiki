@@ -1,9 +1,17 @@
 Page for setting goals and tracking project progress, updated weekly
 
+# Future goals
+- [ ] Complete and submit [fix on Phyloref statuses](https://github.com/phyloref/jphyloref/pull/24).
+- [ ] Add [previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
+
+# November 19 to 23, 2018
+- [ ] Finish adding the PHYX-to-JSON-LD converter to the Clade Ontology test suite ([clade-ontology#47](https://github.com/phyloref/clade-ontology/pull/47)).
+- [ ] Finish pull requests for [jphyloref#36](https://github.com/phyloref/jphyloref/pull/36).
+
 # November 12 to 16, 2018
-- [ ] Follow up on the sticker and T-shirt designs.
-- [ ] Finish [basic test suite for JPhyloRef](https://github.com/phyloref/jphyloref/pull/30), hopefully squashing [#24](https://github.com/phyloref/jphyloref/pull/24) on the way.
-- [ ] Add the JavaScript PHYX-to-JSON-LD converter to the Clade Ontology test suite.
+- [x] Follow up on the sticker and T-shirt designs.
+- [x] Finish [basic test suite for JPhyloRef](https://github.com/phyloref/jphyloref/pull/30) as well as [support for JSON-LD in TestCommand](https://github.com/phyloref/jphyloref/pull/35).
+- [x] Started working on the JavaScript PHYX-to-JSON-LD converter to the Clade Ontology test suite, including [required changes to the Curation Tool](https://github.com/phyloref/curation-tool/pull/114).
 
 # November 5 to 9, 2018
 - [ ] Continue working on JPhyloRef and Clade Ontology with a goal of producing lists of passing and failing phyloreferences and producing the Clade Ontology as an OWL ontology
