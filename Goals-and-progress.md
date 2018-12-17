@@ -1,8 +1,21 @@
 Page for setting goals and tracking project progress, updated weekly
 
 # Future goals
+- [ ] Finish [Curation Tool UI updates](https://github.com/phyloref/curation-tool/pull/118).
+- [ ] Test and merge support for [multiple external specifiers](https://github.com/phyloref/curation-tool/pull/116).
 - [ ] Complete and submit [fix on Phyloref statuses](https://github.com/phyloref/jphyloref/pull/24).
+- [ ] Delete [phyx2owl from Clade Ontology](https://github.com/phyloref/clade-ontology/pull/52).
+
+# December 17 to 21, 2018
 - [ ] Add [previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
+- [ ] Finish and submit script to [synthesize into a single combined ontology](https://github.com/phyloref/clade-ontology/pull/48).
+
+# December 10 to 14, 2018
+- [ ] Wrote draft of blog post on the Durham trip.
+- [ ] Submit [refactors of phyx.js](https://github.com/phyloref/curation-tool/pull/124).
+- [x] Submitted paperwork for Durham trip.
+- [x] Replaced [Python test suite with a Node.js test suite](https://github.com/phyloref/clade-ontology/pull/47).
+- [x] Improved JPhyloRef to [read content from STDIN](https://github.com/phyloref/jphyloref/pull/36) and to [read JSON-LD directly](https://github.com/phyloref/jphyloref/pull/35).
 
 # November 19 to 23, 2018
 - [ ] Finish adding the PHYX-to-JSON-LD converter to the Clade Ontology test suite ([clade-ontology#47](https://github.com/phyloref/clade-ontology/pull/47)).
