@@ -21,8 +21,8 @@ Page for setting goals and tracking project progress, updated weekly
 - [x] Improved JPhyloRef to [read content from STDIN](https://github.com/phyloref/jphyloref/pull/36) and to [read JSON-LD directly](https://github.com/phyloref/jphyloref/pull/35).
 
 # November 19 to 23, 2018
-- [ ] Finish adding the PHYX-to-JSON-LD converter to the Clade Ontology test suite ([clade-ontology#47](https://github.com/phyloref/clade-ontology/pull/47)).
-- [ ] Finish pull requests for [jphyloref#36](https://github.com/phyloref/jphyloref/pull/36).
+- [x] Finish adding the PHYX-to-JSON-LD converter to the Clade Ontology test suite ([clade-ontology#47](https://github.com/phyloref/clade-ontology/pull/47)).
+- [x] Finish pull requests for [jphyloref#36](https://github.com/phyloref/jphyloref/pull/36).
 
 # November 12 to 16, 2018
 - [x] Follow up on the sticker and T-shirt designs.
