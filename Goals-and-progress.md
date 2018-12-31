@@ -8,6 +8,7 @@ Page for setting goals and tracking project progress, updated weekly
 
 # December 31 to January 1, 2019
 - [ ] Submit stickers for printing.
+- [ ] Finish [providing additional information during phyloref testing](https://github.com/phyloref/clade-ontology/pull/54) and [incorporate previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
 - [ ] Delete [phyx2owl from Clade Ontology](https://github.com/phyloref/clade-ontology/pull/52).
 - [ ] Add [previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
 - [ ] Finish and submit script to [synthesize into a single combined ontology](https://github.com/phyloref/clade-ontology/pull/48).
@@ -16,6 +17,7 @@ Page for setting goals and tracking project progress, updated weekly
 - [x] Respond to comments on [behavior-based tests](https://github.com/phyloref/curation-tool/pull/132).
 - [x] Research sticker companies and choose company to use.
 - [x] Explored the practicality of using [Vue CLI](https://cli.vuejs.org/) to break up the Curation Tool into components.
+- [x] Worked on [providing additional information during phyloref testing](https://github.com/phyloref/clade-ontology/pull/54) as an intermediate step to [incorporating previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
 
 # December 17 to 21, 2018
 - [x] Submit travel grant application for US2TS 2019
