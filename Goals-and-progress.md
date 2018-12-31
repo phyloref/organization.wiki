@@ -15,6 +15,7 @@ Page for setting goals and tracking project progress, updated weekly
 # December 24 to 28, 2018
 - [x] Respond to comments on [behavior-based tests](https://github.com/phyloref/curation-tool/pull/132).
 - [x] Research sticker companies and choose company to use.
+- [x] Explored the practicality of using [Vue CLI](https://cli.vuejs.org/) to break up the Curation Tool into components.
 
 # December 17 to 21, 2018
 - [x] Submit travel grant application for US2TS 2019
