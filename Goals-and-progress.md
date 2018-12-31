@@ -3,11 +3,25 @@ Page for setting goals and tracking project progress, updated weekly
 # Future goals
 - [ ] Test and merge support for [multiple external specifiers](https://github.com/phyloref/curation-tool/pull/116).
 - [ ] Complete and submit [fix on Phyloref statuses](https://github.com/phyloref/jphyloref/pull/24).
+- [ ] Finish [Curation Tool UI updates](https://github.com/phyloref/curation-tool/pull/118).
 - [ ] Incorporate changes from [first major revision of Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/pull/29) into phyx.js.
 
+# December 31 to January 1, 2019
+- [ ] Submit stickers for printing.
+- [ ] Delete [phyx2owl from Clade Ontology](https://github.com/phyloref/clade-ontology/pull/52).
+- [ ] Add [previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
+- [ ] Finish and submit script to [synthesize into a single combined ontology](https://github.com/phyloref/clade-ontology/pull/48).
+
+# December 24 to 28, 2018
+- [x] Respond to comments on [behavior-based tests](https://github.com/phyloref/curation-tool/pull/132).
+- [x] Research sticker companies and choose company to use.
+
 # December 17 to 21, 2018
-- [ ] Finish [behavior-based tests](https://github.com/phyloref/curation-tool/pull/132).
-- [ ] Go through [first major revision of Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/pull/29)
+- [x] Submit travel grant application for US2TS 2019
+- [x] Finish and submit [behavior-based tests](https://github.com/phyloref/curation-tool/pull/132) for review.
+- [x] Go through [first major revision of Phyloref Ontology](https://github.com/phyloref/phyloref-ontology/pull/29)
+- [x] Incorporated improvements to [phyx.js](https://github.com/phyloref/curation-tool/pull/134) and [JSON-LD generation](https://github.com/phyloref/curation-tool/pull/124).
+- [x] Tested changes in [Phyloref Ontology generation](https://github.com/phyloref/phyloref-ontology/pull/30).
 - [ ] Delete [phyx2owl from Clade Ontology](https://github.com/phyloref/clade-ontology/pull/52).
 - [ ] Add [previously curated phyloreferences](https://github.com/phyloref/clade-ontology/pull/45).
 - [ ] Finish and submit script to [synthesize into a single combined ontology](https://github.com/phyloref/clade-ontology/pull/48).
