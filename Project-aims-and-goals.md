@@ -18,16 +18,19 @@ The four listed goals were:
   - [ ] We will extend the proof-of-concept application to allow users to query and navigate EOL with phyloreferences, using the full synthetic Open Tree of Life.
     - **Not started**, see [overall project plan](https://github.com/phyloref/organization/projects/1) for scheduling.
 
-The twelve specific aims listed are:
-- [ ] (1a) Development of phyloreferencing ontology
-- [ ] (1b) Specification for ontology-based phyloreference construction
-- [ ] (1c) Tool for converting phylogenies into OWL ontologies
-- [ ] (2a) Ontology-based interface for RegNum
-- [ ] (2b) Literature extraction of phylogenetic definitions
-- [ ] (2c) Tool for transforming RegNum content to OWL
-- [ ] (3) Webapp for querying of large tree with phyloreferences
-- [ ] (4a) Algorithm to map between tree terminal nodes and taxonomies
-- [ ] (4b) Algorithm to map between tree internal nodes and taxonomies
-- [ ] Test cases, software testing, query result vetting
-- [ ] Development of online instructional module
-- [ ] Development of Museum exhibit
+The twelve specific aims are listed below.
+
+| Specific aim | Timeline | Repository |
+| ------------ | -------- | ---------- |
+| (I.a) Development of phyloreferencing ontology | In progress | [phyloref/phyloref-ontology](http://github.com/phyloref/phyloref-ontology) |
+| (I.b) Specification for ontology-based phyloreference construction | In progress | [phyloref/specification](https://github.com/phyloref/specification), [phyloref/phyx.js](https://github.com/phyloref/phyx.js) |
+| (I.c) Tool for converting phylogenies into OWL ontologies | 2019 Q1 | [phyloref/phylo2owl](https://github.com/phyloref/phylo2owl)
+| (II.a) Ontology-based interface for RegNum | Planning | N/A |
+| (II.b) Literature extraction of phylogenetic definitions | In progress | N/A |
+| (II.c) Tool for transforming RegNum content to OWL | In progress | N/A |
+| (III) Webapp for querying of large tree with phyloreferences | Starting soon | N/A |
+| (IV.a) Algorithm to map between tree terminal nodes and taxonomies | In progress | [phyloref/curation-tool](https://github.com/phyloref/curation-tool) |
+| (IV.b) Algorithm to map between tree internal nodes and taxonomies | In progress | [phyloref/curation-tool](https://github.com/phyloref/curation-tool) |
+| Test cases, software testing, query result vetting | In progress | All |
+| Development of online instructional module | 2019 Q2 | N/A |
+| Development of Museum exhibit | 2019 Q2 | N/A |
